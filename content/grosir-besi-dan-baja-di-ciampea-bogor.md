@@ -1,6 +1,7 @@
 ---
 title: "Grosir Besi dan Baja di Ciampea Bogor"
 date: "2025-03-25"
+lastmod: "2026-12-03"
 toc: true
 draft: false
 description: "Grosir Besi dan Baja di Ciampea Bogor. Konstruksi yg kuat bukan hanya tergantung pada rancangan arsitektur, tetapi juga pada pemilihan bahan yang tepat..."
@@ -8,229 +9,234 @@ meta_title: "Grosir Besi dan Baja di Ciampea Bogor"
 focus_keyphrase: "grosir besi dan baja di ciampea bogor"
 featured_image: "/images/bogor/toko-distributor-besi-bogor-86.jpg"
 ---
+**Grosir Besi dan Baja di Ciampea Bogor** – Membangun infrastruktur yang andal dan tahan lama membutuhkan fondasi yang kokoh. Kami, Sumber Baja Mandiri, adalah mitra terpercaya Anda dalam penyediaan material besi dan baja berkualitas tinggi di Ciampea Bogor, siap mendukung setiap tahapan proyek konstruksi Anda.
 
-Konstruksi yg kuat bukan hanya tergantung pada rancangan arsitektur, tetapi juga pada pemilihan bahan yang tepat. Besi dan besi baja berkualitas tinggi adalah komponen utama untuk memastikan kekuatan struktur dalam beraneka situasi lingkungan. Untuk itu, **Toko Sumber Baja Mandiri** ada sebagai jawaban terbaik bagi Anda yang memerlukan material Besi dan Baja di wilayah Ciampea.
-
-Mulai dari beton besi hingga ringan baja, kami menawarkan aneka jenis bahan yang telah sesuai kriteria industri serta terbukti memiliki ketahanan yang baik. Selaku pemasok bahan bangunan yg terpercaya, kami bertekad untuk menyediakan produk unggulan serta layanan yang profesional agar mendukung pelaksanaan proyek konstruksi Anda dengan dengan mutu terbaik.
+Mulai dari kebutuhan dasar seperti besi beton hingga solusi modern seperti baja ringan, kami menyediakan beragam produk yang telah memenuhi standar industri dan teruji ketahanannya. Sebagai pemasok bahan bangunan terkemuka, kami berkomitmen untuk memberikan produk unggulan serta layanan profesional yang akan memaksimalkan keberhasilan proyek Anda.
 
 ![Grosir Besi dan Baja di Ciampea Bogor](/images/bogor/toko-distributor-besi-bogor-86.jpg)
 
-## Keunggulan Toko Sumber Baja Mandiri di Ciampea
+## Mengapa Memilih Sumber Baja Mandiri di Ciampea Bogor?
 
-Sebagai pemasok material Besi dan Baja terkemuka di wilayah Ciampea, kami menawarkan aneka keistimewaan yg akan menyediakan berbagai keistimewaan yg akan memberi nilai tambahan bagi proyek Anda:
+Sebagai distributor besi dan baja utama di wilayah Ciampea, kami menawarkan sejumlah keunggulan kompetitif yang akan memberikan nilai tambah signifikan bagi proyek Anda:
 
-### 1\. Ketersediaan Stok Lengkap
+### 1. Stok Lengkap dan Siap Kirim
 
-Kami senantiasa menjamin persediaan bahan dalam jumlah besar agar pelanggan tak perlu cemas akan kehabisan material. Melalui persediaan yg selalu ada, pelaksanaan proyek Anda dapat berlangsung tanpa adanya kendala akibat keterlambatan pengiriman material.
+Kami selalu memastikan ketersediaan stok yang melimpah, sehingga Anda tidak perlu khawatir akan keterlambatan karena kekurangan material. Dengan persediaan yang stabil, proyek Anda dapat berjalan lancar tanpa hambatan.
 
-### 2\. Harga Kompetitif dan Transparan
+### 2. Harga Bersaing dengan Transparansi Penuh
 
-Kami menyediakan tarif yang terbaik di industri tanpa perlu mengurangi kualitas. Perusahaan kami menawarkan harga yang transparan dan transparan, tanpa tarif tambahan yg tersembunyi, sehingga pelanggan dapat mengelola anggaran proyek dengan efisien. Perusahaan kami secara berkala memberikan promosi serta diskon spesial untuk transaksi dalam jumlah yg besar.
+Kami menawarkan harga yang kompetitif di pasar tanpa mengorbankan kualitas produk. Kami menjamin transparansi harga, tanpa biaya tersembunyi, memungkinkan Anda mengelola anggaran proyek secara efisien. Dapatkan informasi detail terkait [[[PLACEHOLDER_N]]] untuk mengetahui penawaran terbaik kami.
 
-### 3\. Kualitas Terjamin dan Standar SNI
+### 3. Kualitas Terjamin dan Sesuai SNI
 
-Setiap produk produk yang kami tawarkan berasal dari produsen yg dapat diandalkan dan telah sesuai dengan kriteria industri, termasuk **Standar Nasional Indonesia (SNI)**. Dengan mutu yang terjamin, produk kami memiliki daya tahan yang tinggi pada tekanan, karat, serta kondisi lingkungan lain.
+Semua produk kami bersumber dari produsen terpercaya dan memenuhi **Standar Nasional Indonesia (SNI)**. Kualitas yang terjamin memastikan daya tahan tinggi terhadap tekanan, korosi, dan berbagai kondisi lingkungan.
 
-### 4\. Layanan Profesional dan Konsultasi Gratis
+### 4. Dukungan Teknis dan Konsultasi Gratis
 
-Group kami terdiri dari tenaga yg siap menolong Anda untuk memilih bahan yang tepat bagi permintaan proyek. Kami juga menawarkan konsultasi gratis bagi menolong pelanggan dalam menentukan tipe serta detil Besi dan Baja yang sesuai guna.
+Tim ahli kami siap membantu Anda memilih material yang paling sesuai dengan kebutuhan spesifik proyek Anda. Kami menyediakan konsultasi gratis untuk membantu Anda menentukan jenis dan spesifikasi besi baja yang tepat.
 
-### 5\. Pengiriman Cepat dan Aman di Ciampea
+### 5. Pengiriman Cepat dan Aman di Area Ciampea Bogor
 
-Kami melayani pengiriman ke lokasi di Ciampea serta sekitarnya dalam tanggap dan terjamin. Dengan memiliki armada logistik yg terpercaya, pesanan Anda bakal tiba dengan tepat waktu tanpa hambatan. Kami juga memastikan kemasan yang terjamin agar barang tiba dalam kondisi yang sempurna.
+Kami melayani pengiriman cepat dan aman ke seluruh wilayah Ciampea Bogor dan sekitarnya. Armada logistik kami yang terpercaya menjamin ketepatan waktu pengiriman dan kondisi barang yang sempurna.
 
-### 6\. Beragam Pilihan Produk dalam Satu Tempat
+### 6. Pilihan Produk Terlengkap dalam Satu Lokasi
 
-Kami menawarkan banyak jenis Besi dan Baja di satu-satunya lokasi, sehingga customer tidak perlu mencari di banyak tempat yg berbeda. Dengan adanya pilihan dimensi serta spesifikasi, pelanggan bisa mendapatkan semua bahan yang dibutuhkan pada sekali pembelian.
+Kami menyediakan berbagai jenis besi dan baja dalam satu tempat, menghemat waktu dan upaya Anda. Dengan beragam dimensi dan spesifikasi, Anda dapat menemukan semua yang Anda butuhkan dalam satu kunjungan.
 
-### 7\. Pelayanan Ramah dan Responsif
+### 7. Pelayanan Pelanggan yang Ramah dan Responsif
 
-Kami senantiasa memprioritaskan kepuasan customer dengan layanan yang ramah dan responsif. Grup customer service kami siap sedia menolong menjawab pertanyaan serta menyediakan informasi terkait produk serta layanan kami dengan cepat serta akurat.
+Kami memprioritaskan kepuasan pelanggan dengan pelayanan yang ramah dan responsif. Tim layanan pelanggan kami siap menjawab pertanyaan Anda dan memberikan informasi produk secara akurat dan cepat.
 
-## Jenis Besi dan Baja yang Tersedia di Ciampea
 
-Kami memiliki aneka jenis Besi dan Baja berkualitas tinggi dalam memenuhi permintaan berbagai jenis konstruksi skala kecil hingga skala besar. Di bawah ini merupakan sejumlah produk terbaik kami yg sudah dipercaya oleh ribuan customer seluruh Indonesia untuk konstruksi berukuran kecil sampai besar:
 
-### 1\. Besi Beton
+## Ragam Produk Besi dan Baja yang Kami Sediakan di Ciampea Bogor
 
-Besi beton adalah material utama material penting dalam konstruksi bangunan karena berfungsi sebagai penguat pada beton bertulang. Material ini sangat karena ia menyediakan kekuatan tarik untuk struktur beton yang secara hanya memiliki daya tekan. Kami menyediakan dua jenis besi beton dalam mutu premium:
+Kami menawarkan berbagai jenis besi dan baja berkualitas tinggi untuk memenuhi kebutuhan konstruksi skala kecil hingga besar. Berikut beberapa produk unggulan yang telah dipercaya oleh ribuan pelanggan di seluruh Indonesia:
+
+### 1. Besi Beton
+
+Besi beton merupakan material krusial dalam konstruksi bangunan, berfungsi sebagai penguat pada beton bertulang. Material ini memberikan kekuatan tarik yang esensial, karena beton, secara inheren, hanya memiliki daya tekan yang kuat. Kami menawarkan dua jenis besi beton dengan mutu premium:
 
 #### a. Besi Beton Polos (BJTP)
 
 **Karakteristik:**
 
-- Memiliki surface halus tanpa adanya gerigi
-- Diameter tersedia: 6mm, 8mm, 10mm, 12mm, 16mm, dan 19mm
-- Kekuatan tarik minimum: 240 MPa
-- Panjang standar: 12 meter per batang
+- Permukaan halus tanpa gerigi.
+- Diameter tersedia: 6mm, 8mm, 10mm, 12mm, 16mm, dan 19mm.
+- Kekuatan tarik minimum: 240 MPa.
+- Panjang standar: 12 meter per batang.
 
-**Aplikasi Ideal:**
+**Aplikasi yang Direkomendasikan:**
 
-- Proyek konstruksi kecil seperti rumah tinggal satu lantai
-- Pembuatan pagar, teralis, serta ornamen bangunan
-- Konstruksi non-struktural seperti saluran air dan drainase
-- Proyek renovasi rumah serta bangunan sederhana
+- Proyek konstruksi skala kecil seperti rumah tinggal satu lantai.
+- Pembuatan pagar, teralis, dan elemen dekoratif bangunan.
+- Konstruksi non-struktural seperti saluran air dan drainase.
+- Proyek renovasi bangunan sederhana.
 
-**Keunggulan:**
+**Keunggulannya:**
 
-- Mudah dibengkokkan serta dibentuk berdasarkan permintaan
-- Harga lebih ekonomis dibandingkan besi ulir
-- Pemasangan lebih mudah dan praktis
-- Cocok untuk wilayah dengan risiko gempa yang rendah
+- Mudah ditekuk dan dibentuk sesuai kebutuhan desain.
+- Harga relatif ekonomis dibandingkan besi ulir.
+- Pemasangan yang mudah dan praktis.
+- Ideal untuk daerah dengan risiko gempa rendah.
 
 #### b. Besi Beton Ulir (BJTD)
 
 **Karakteristik:**
 
-- Memiliki tekstur bergerigi (deformed) yang menambah kekuatan cengkeram pada beton
-- Diameter tersedia: 10mm, 13mm, 16mm, 19mm, 22mm, 25mm, 29mm, dan 32mm
-- Kekuatan tarik minimum: 400 MPa sampai 500 MPa berdasarkan grade
-- Panjang standar: 12 meter setiap batang
+- Permukaan bergerigi (deformed) untuk cengkeraman yang lebih kuat pada beton.
+- Diameter tersedia: 10mm, 13mm, 16mm, 19mm, 22mm, 25mm, 29mm, dan 32mm.
+- Kekuatan tarik minimum: 400 MPa hingga 500 MPa, tergantung grade.
+- Panjang standar: 12 meter per batang.
 
-**Aplikasi Ideal:**
+**Aplikasi yang Direkomendasikan:**
 
-- Struktur bangunan bertingkat serta gedung pencakar langit
-- Proyek infrastruktur besar seperti jembatan, bendungan, serta pelabuhan
-- Bangunan di area rawan gempa
-- Struktur yang mempertahankan beban dinamis tinggi
+- Struktur bangunan bertingkat dan gedung pencakar langit.
+- Proyek infrastruktur besar seperti jembatan, bendungan, dan pelabuhan.
+- Bangunan di daerah rawan gempa.
+- Struktur yang menahan beban dinamis tinggi.
 
-**Keunggulan:**
+**Keunggulannya:**
 
-- Daya lekat dengan beton 40% lebih kuat jika dibandingkan besi polos
-- Meningkatkan kekuatan struktur secara signifikan
-- Mengurangi risiko pergeseran saat terjadi getaran atau gempa
-- Sesuai dengan kriteria SNI 2052:2017 untuk konstruksi bangunan tahan gempa
+- Daya lekat dengan beton 40% lebih kuat dibandingkan besi polos.
+- Meningkatkan kekuatan struktur secara signifikan.
+- Mengurangi risiko pergeseran akibat getaran atau gempa.
+- Sesuai dengan standar SNI 2052:2017 untuk konstruksi tahan gempa.
 
-Besi beton yang kami sediakan sudah lulus uji laboratorium dan memiliki sertifikasi SNI (Standar Nasional Indonesia), agar memberikan jaminan ketahanan terhadap tekanan serta beban berat, agar keamanan dalam setiap konstruksi yg kamu kerjakan. Kami juga menyediakan servis pemotongan serta pembengkokan sesuai kebutuhan desain proyek Anda.
+Besi beton yang kami suplai telah melalui uji laboratorium dan bersertifikasi SNI, menjamin kekuatan dan keamanan dalam setiap aplikasi konstruksi Anda. Kami juga menyediakan layanan pemotongan dan pembengkokan besi beton sesuai desain proyek Anda.
 
-### 2\. Besi Wiremesh
+### 2. Besi Wiremesh
 
-Besi wiremesh adalah lembaran logam yang dibentuk dari anyaman kawat baja yang berperan untuk memperkuat struktur beton pada proyek pengecoran dasar, dinding, dan jalan. Bahan ini menjadi solusi efektif untuk distribusi muatan yg merata dan menghindari pecah pada bangunan beton.
+Besi wiremesh adalah lembaran logam yang terbuat dari anyaman kawat baja, berperan penting dalam memperkuat struktur beton pada pengecoran dasar, dinding, dan jalan. Material ini efektif dalam mendistribusikan beban secara merata dan mencegah retakan pada konstruksi beton.
 
 **Spesifikasi Produk:**
 
 - **Jenis Wire Mesh:**
-    - Wire Mesh M4 – M12 (diameter kawat 4mm – 12mm)
-    - Wire Mesh standar dan fabrikasi
-    - Roll Mesh (gulungan) dan Lembaran Mesh
-- **Ukuran Grid:** 15x15cm, 20x20cm, 25x25cm, dan custom berdasarkan permintaan
-- **Ukuran Lembaran:** 2,1m x 5,4m (standar) serta ukuran custom
-- **Bahan:** Baja karbon medium, dan tinggi
+    - Wire Mesh M4 – M12 (diameter kawat 4mm – 12mm).
+    - Wire Mesh standar dan fabrikasi.
+    - Roll Mesh (gulungan) dan Lembaran Mesh.
+- **Ukuran Grid:** 15x15cm, 20x20cm, 25x25cm, dan ukuran custom sesuai permintaan.
+- **Ukuran Lembaran:** 2,1m x 5,4m (standar) dan ukuran custom.
+- **Bahan:** Baja karbon medium dan tinggi.
 
 **Varian Produk:**
 
-- **Wiremesh Galvanis:** Dilapisi seng untuk perlindungan terhadap korosi
-- **Wiremesh Biasa:** Tanpa adanya lapisan, cocok untuk area interior
-- **Wiremesh Custom:** Dibuat sesuai spesifikasi khusus proyek
+- **Wiremesh Galvanis:** Dilapisi seng untuk perlindungan korosi.
+- **Wiremesh Biasa:** Tanpa lapisan, cocok untuk aplikasi interior.
+- **Wiremesh Custom:** Dibuat sesuai spesifikasi proyek Anda.
 
-**Keunggulan Wiremesh kami:**
+**Keunggulan Wiremesh Kami:**
 
-- Mempercepat proses proyek konstruksi hingga 30-40% jika dibandingkan metode standar
-- Mengurangi kemungkinan pecah pada beton melalui penyebaran beban yang lebih
-- Memberikan kekuatan yg stabil pada seluruh struktur
-- Mengurangi jumlah sambungan yg mungkin menjadi titik lemah
-- Mengurangi biaya tenaga kerja karena kemudahan dan kecepatan pemasangan
-- Tersedia dalam aneka ukuran dan spesifikasi yg dapat diatur dengan permintaan proyek Anda
+- Mempercepat proses konstruksi hingga 30-40% dibandingkan metode konvensional.
+- Mengurangi risiko retak pada beton melalui distribusi beban yang optimal.
+- Memberikan kekuatan dan stabilitas yang konsisten pada seluruh struktur.
+- Mengurangi jumlah sambungan yang berpotensi menjadi titik lemah.
+- Menghemat biaya tenaga kerja karena kemudahan dan kecepatan pemasangan.
+- Tersedia dalam berbagai ukuran dan spesifikasi yang dapat disesuaikan dengan permintaan proyek Anda.
 
 **Aplikasi Ideal:**
 
-- Pengecoran dasar rumah, gedung, dan area komersial
-- Pembuatan jalan beton serta perkerasan tempat parkir
-- Konstruksi landasan pesawat serta pelabuhan
-- Pembuatan kolam renang dan struktur penampung air
-- Penguat dinding panel dan partisi
-- Pembuatan tanggul serta saluran irigasi
+- Pengecoran dasar rumah, gedung, dan area komersial.
+- Pembuatan jalan beton dan perkerasan parkir.
+- Konstruksi landasan pesawat dan pelabuhan.
+- Pembuatan kolam renang dan struktur penampung air.
+- Penguat dinding panel dan partisi.
+- Pembuatan tanggul dan saluran irigasi.
 
-Kami menyediakan wiremesh dalam berbagai ukuran, baik format lembaran maupun gulungan, yg dapat disesuaikan dengan permintaan proyek kamu. Tim konsultan teknis kami siap sedia membantu memilih spesifikasi wiremesh yang tepat untuk permintaan konstruksi spesifik kamu.
+Kami menyediakan wiremesh dalam berbagai ukuran, baik lembaran maupun gulungan, sesuai dengan kebutuhan spesifik proyek Anda. Konsultan teknis kami siap membantu Anda memilih spesifikasi wiremesh yang paling tepat.
 
-### 3\. Bondek
+### 3. Bondek
 
-Bondek adalah material pelapis lantai modern yg berperan sebagai pengganti kerangka konvensional serta sekaligus berfungsi sebagai penguat positif untuk lantai beton. Material ini terbuat dari logam ringan berkualitas tinggi yang berlapis galvanis agar daya tahan terhadap korosi.
+Bondek adalah material pelapis lantai modern yang berfungsi sebagai pengganti bekisting konvensional sekaligus memberikan penguatan positif pada lantai beton. Terbuat dari logam ringan berkualitas tinggi dengan lapisan galvanis yang tahan korosi.
 
 **Spesifikasi Teknis:**
 
-- **Ketebalan:** 0,65mm, 0,70mm, 0,75mm, dan 1,0mm
-- **Lebar Efektif:** 1000mm
-- **Panjang:** 1,5m sampai 12m (bisa diatur dengan permintaan)
-- **Tinggi Gelombang:** 50mm-55mm
-- **Material:** Logam galvanis dengan lapisan zinc 220-275 g/m²
-- **Kekuatan Tarik:** Minimum 550 MPa
-- **Standar Produksi:** SNI serta ASTM A653/A653M
+- **Ketebalan:** 0,65mm, 0,70mm, 0,75mm, dan 1,0mm.
+- **Lebar Efektif:** 1000mm.
+- **Panjang:** 1,5m hingga 12m (dapat disesuaikan).
+- **Tinggi Gelombang:** 50mm-55mm.
+- **Material:** Logam galvanis dengan lapisan zinc 220-275 g/m².
+- **Kekuatan Tarik:** Minimum 550 MPa.
+- **Standar Produksi:** SNI dan ASTM A653/A653M.
 
 **Varian Produk:**
 
-- **Bondek Regular:** Untuk aplikasi dasar beton standar
-- **Bondek Heavy Duty:** Dikhususkan untuk area dengan beban tinggi
-- **Bondek Tahan Api:** Dengan rating tahan api hingga 2 jam
+- **Bondek Regular:** Aplikasi beton standar.
+- **Bondek Heavy Duty:** Untuk area dengan beban tinggi.
+- **Bondek Tahan Api:** Dengan rating tahan api hingga 2 jam.
 
-**Keunggulan Bondek kami:**
+**Keunggulan Bondek Kami:**
 
-- Mempercepat proses pengecoran hingga 40% karena dapat langsung dipasang tanpa adanya memerlukan bekisting tambahan
-- Mengurangi jumlah pemakaian kayu dalam proyek konstruksi hingga 90%, sehingga lebih ramah lingkungan serta ekonomis
-- Menjadikan struktur jadi kokoh dan ketahanan yg optimal terhadap beban hidup serta beban mati
-- Menghemat biaya tenaga kerja dan waktu pemasangan hingga 30%
-- Memiliki perhitungan yg lebih presisi dan dapat diprediksi
-- Mengurangi jumlah beton yang dibutuhkan kurang lebih 15-20%
-- Permukaan bergelombang menyediakan ikatan yang kuat pada beton
-- Dapat digunakan sebagai plafon sementara sebelum finishing finishing
-- Memungkinkan span yang lebih panjang tanpa tiang penyangga
+- Mempercepat proses pengecoran hingga 40%.
+- Mengurangi penggunaan kayu hingga 90%, lebih ramah lingkungan dan ekonomis.
+- Meningkatkan kekuatan dan ketahanan struktur.
+- Menghemat biaya tenaga kerja dan waktu pemasangan hingga 30%.
+- Perhitungan yang presisi.
+- Mengurangi kebutuhan beton hingga 15-20%.
+- Permukaan bergelombang memastikan ikatan kuat dengan beton.
+- Dapat digunakan sebagai plafon sementara.
+- Memungkinkan bentang yang lebih panjang tanpa tiang penyangga.
 
 **Aplikasi Ideal:**
 
-- Konstruksi lantai pada gedung bertingkat
-- Lantai mezzanine serta mezanin
-- Deck jembatan dan lantai parkir
-- Bangunan industri serta gudang
-- Lantai apartemen serta hotel
-- Pusat perbelanjaan serta area komersial
+- Lantai gedung bertingkat.
+- Lantai mezzanine.
+- Deck jembatan dan parkir.
+- Bangunan industri dan gudang.
+- Lantai apartemen dan hotel.
+- Pusat perbelanjaan dan area komersial.
 
-Kami menyediakan layanan konsultasi teknis untuk menolong menghitung kebutuhan bondek, jarak antar tulangan, dan ketebalan beton yang optimal untuk proyek kamu. Layanan pemasangan dari tim profesional juga tersedia untuk memastikan hasil yg sempurna.
+Kami menawarkan layanan konsultasi teknis untuk menghitung kebutuhan bondek, jarak tulangan, dan ketebalan beton yang optimal. Layanan pemasangan profesional juga tersedia.
 
-### 4\. Baja Ringan
+### 4. Baja Ringan
 
-Baja ringan merupakan bahan struktural modern yang digunakan untuk rangka atap dan struktur pendukung yang lain. Dibuat dari baja mutu tinggi tinggi dengan proses baja dingin yg menyediakan daya optimal dengan bobot minimal.
+Baja ringan adalah bahan struktural modern untuk rangka atap dan struktur pendukung lainnya, terbuat dari baja mutu tinggi dengan proses pembentukan dingin untuk memaksimalkan kekuatan dengan bobot minimal.
 
 **Spesifikasi Produk:**
 
 - **Jenis Profil:**
-    - Reng (purlin): C75, C100
-    - Kanal (canal): C80, C100, C125
-    - Truss: T.65, T.75
-    - Track dan Stud: untuk dinding partisi
-- **Ketebalan:** 0,65mm, 0,75mm, 0,85mm, serta 1,0mm
-- **Coating:** Zinc-Aluminium (AZ) yang memiliki ketahanan korosi tinggi (AZ100, AZ150)
-- **Kekuatan Tarik:** Minimum 550 MPa
-- **Standar Produksi:** SNI 8399:2017 serta AS/NZS 4600
+    - Reng (purlin): C75, C100.
+    - Kanal (canal): C80, C100, C125.
+    - Truss: T.65, T.75.
+    - Track dan Stud: untuk dinding partisi.
+- **Ketebalan:** 0,65mm, 0,75mm, 0,85mm, dan 1,0mm.
+- **Coating:** Zinc-Aluminium (AZ) untuk ketahanan korosi tinggi (AZ100, AZ150).
+- **Kekuatan Tarik:** Minimum 550 MPa.
+- **Standar Produksi:** SNI 8399:2017 dan AS/NZS 4600.
 
 **Varian Produk:**
 
-- **Baja Ringan Premium:** Dengan coating AZ150 serta ketebalan optimal untuk area dengan cuaca ekstrem
-- **Baja Ringan Standar:** Untuk aplikasi umum yang memiliki performa yang baik
-- **Baja Ringan Custom:** Dengan desain khusus untuk permintaan spesifik proyek
+- **Baja Ringan Premium:** AZ150, ketebalan optimal.
+- **Baja Ringan Standar:** Aplikasi umum.
+- **Baja Ringan Custom:** Desain sesuai proyek.
 
-**Keunggulan Baja Ringan kami:**
+**Keunggulan Baja Ringan Kami:**
 
-- Tidak mudah berkarat dan lebih tahan lama dari masa pakai sampai 50 tahun
-- Lebih ringan hingga 60-70% tetapi tetap kuat, dengan rasio kekuatan-berat yang sangat efisien
-- Pemasangan lebih cepat serta efisien, mengurangi waktu konstruksi sampai 40%
-- Tidak mudah mengalami perubahan bentuk karena cuaca atau kelembapan
-- Tahan pada serangan rayap serta jamur
-- Mengurangi berat pada struktur bangunan, cocok untuk renovasi
-- Presisi tinggi dengan toleransi minimal karena diproduksi secara pabrikasi
-- Tidak mudah terbakar (fire resistant) serta tidak menghantarkan panas
-- Ramah lingkungan sebab dapat didaur ulang 100%
-- Biaya perawatan jangka panjang yang minimal
+- Tahan karat hingga 50 tahun.
+- Lebih ringan hingga 60-70% dari baja konvensional.
+- Pemasangan cepat dan efisien.
+- Tidak mudah berubah bentuk akibat cuaca.
+- Tahan rayap dan jamur.
+- Mengurangi beban struktur.
+- Presisi tinggi.
+- Tidak mudah terbakar.
+- Ramah lingkungan dan dapat didaur ulang.
+- Biaya perawatan minimal.
 
 **Aplikasi Ideal:**
 
-- Rangka atap tempat tinggal dan bangunan komersial
-- Struktur pendukung plafon
-- Rangka dinding partisi
-- Struktur lantai mezzanine
-- Rangka penopang panel surya
-- Struktur sementara serta bangunan modular
+- Rangka atap rumah dan bangunan komersial.
+- Struktur pendukung plafon.
+- Rangka dinding partisi.
+- Struktur lantai mezzanine.
+- Rangka penopang panel surya.
+- Struktur sementara dan bangunan modular.
 
-Kami menyediakan layanan perhitungan struktur dan desain baja ringan dengan software khusus yg memastikan keamanan dan efisiensi penggunaan material. Grup instalasi profesional kami juga siap sedia melakukan pemasangan dalam standar keselamatan tertinggi.
+Kami menyediakan perhitungan struktur dan desain baja ringan dengan perangkat lunak khusus untuk memastikan keamanan dan efisiensi material. Tim instalasi profesional kami siap melakukan pemasangan sesuai standar keselamatan tertinggi.
+
+[[[PLACEHOLDER_N]]]
+
+Jangan ragu untuk menghubungi kami untuk mendapatkan informasi lebih lanjut tentang produk dan layanan kami. Dapatkan penawaran harga terbaik dan solusi konstruksi yang tepat untuk proyek Anda di Ciampea Bogor. Kami siap menjadi mitra terpercaya Anda dalam membangun masa depan yang lebih kokoh dan berkelanjutan.
 
 ### 5\. Spandek
 

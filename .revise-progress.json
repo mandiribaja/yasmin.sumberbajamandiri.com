@@ -155,7 +155,13 @@
     "/grosir-besi-dan-baja-di-candali-bogor/",
     "/grosir-besi-dan-baja-di-ciadeg-bogor/",
     "/grosir-besi-dan-baja-di-ciampea-udik-bogor/",
-    "/grosir-besi-dan-baja-di-ciasihan-bogor/"
+    "/grosir-besi-dan-baja-di-ciasihan-bogor/",
+    "/grosir-besi-dan-baja-di-ciampea-bogor/",
+    "/grosir-besi-dan-baja-di-cibatok-i-bogor/",
+    "/grosir-besi-dan-baja-di-cibeuteung-muara-bogor/",
+    "/grosir-besi-dan-baja-di-cibinong-bogor/",
+    "/grosir-besi-dan-baja-di-cibitung-tengah-bogor-2/",
+    "/grosir-besi-dan-baja-di-cibitung-tengah-bogor/"
   ],
   "failed": {
     "/distributor-besi-dan-baja-di-antajaya-bogor/": 2,
@@ -375,14 +381,20 @@
     "/grosir-besi-dan-baja-di-bojongsempu-bogor/": 1,
     "/grosir-besi-dan-baja-di-buanajaya-bogor/": 2,
     "/grosir-besi-dan-baja-di-cadasngampar-bogor/": 2,
-    "/grosir-besi-dan-baja-di-cariu-bogor/": 1,
+    "/grosir-besi-dan-baja-di-cariu-bogor/": 2,
     "/grosir-besi-dan-baja-di-ciampea-bogor/": 1,
-    "/grosir-besi-dan-baja-di-ciapus-bogor/": 1,
-    "/grosir-besi-dan-baja-di-ciaruten-ilir-bogor/": 1,
-    "/grosir-besi-dan-baja-di-ciaruten-udik-bogor/": 1,
-    "/grosir-besi-dan-baja-di-ciawi-bogor/": 1,
-    "/grosir-besi-dan-baja-di-cibadak-bogor/": 1,
-    "/grosir-besi-dan-baja-di-cibadung-bogor/": 1,
-    "/grosir-besi-dan-baja-di-cibanteng-bogor/": 1
+    "/grosir-besi-dan-baja-di-ciapus-bogor/": 2,
+    "/grosir-besi-dan-baja-di-ciaruten-ilir-bogor/": 2,
+    "/grosir-besi-dan-baja-di-ciaruten-udik-bogor/": 2,
+    "/grosir-besi-dan-baja-di-ciawi-bogor/": 2,
+    "/grosir-besi-dan-baja-di-cibadak-bogor/": 2,
+    "/grosir-besi-dan-baja-di-cibadung-bogor/": 2,
+    "/grosir-besi-dan-baja-di-cibanteng-bogor/": 2,
+    "/grosir-besi-dan-baja-di-cibeber-ii-bogor/": 1,
+    "/grosir-besi-dan-baja-di-cibedug-bogor/": 1,
+    "/grosir-besi-dan-baja-di-cibentang-bogor/": 1,
+    "/grosir-besi-dan-baja-di-cibeureum-bogor/": 1,
+    "/grosir-besi-dan-baja-di-cibeuteung-udik-bogor/": 1,
+    "/grosir-besi-dan-baja-di-cibunar-bogor/": 1
   }
 }

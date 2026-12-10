@@ -1,7 +1,7 @@
 ---
 title: "Distributor Besi dan Baja di Srogol Bogor"
 date: "2025-03-26"
-lastmod: "2026-11-24"
+lastmod: "2026-12-10"
 toc: true
 draft: false
 description: "Distributor Besi dan Baja di Srogol Bogor. Merencanakan pengerjaan atau pembaruan bangunan adalah aspek yang sangat vital, tergolong di dalam menentukan..."
@@ -183,7 +183,7 @@ Bondek adalah pelapis dasar modern yang berfungsi sebagai pengganti bekisting ko
 
 Kami menawarkan layanan bantuan teknis untuk menentukan kebutuhan bondek, spasi tulangan, dan ketebalan beton yang optimal untuk proyek Anda. Layanan pemasangan profesional juga tersedia.
 
-Untuk informasi lebih lanjut mengenai produk dan layanan kami di Srogol Bogor, silakan hubungi kami. Jangan ragu untuk [mengunjungi halaman kontak kami](URL) atau hubungi tim kami melalui tombol Telepon/WhatsApp pada halaman ini. Kami siap membantu Anda mewujudkan proyek konstruksi yang sukses! [Distributor Besi dan Baja di Laladon Bogor](/distributor-besi-dan-baja-di-laladon-bogor/) — Pilihan material yang tepat, fondasi keberhasilan proyek Anda.
+Untuk informasi lebih lanjut mengenai produk dan layanan kami di Srogol Bogor, silakan hubungi kami. Jangan ragu untuk [mengunjungi halaman kontak kami](URL) atau hubungi tim kami melalui tombol Telepon/WhatsApp pada halaman ini. Kami siap membantu Anda mewujudkan proyek konstruksi yang sukses! [Distributor Besi dan Baja di Laladon Bogor](/distributor-besi-dan-baja-di-cikahuripan-bogor/) — Pilihan material yang tepat, fondasi keberhasilan proyek Anda.
 
 ### 4\. Baja Ringan
 

@@ -1,6 +1,7 @@
 ---
 title: "Grosir Besi dan Baja di Jayaraharja Bogor"
 date: "2025-03-24"
+lastmod: "2026-12-12"
 toc: true
 draft: false
 description: "Grosir Besi dan Baja di Jayaraharja Bogor. Dalam dunia pembangunan, menentukan produk terbaik menjadi faktor yang amat krusial untuk memastikan kekokohan..."
@@ -8,183 +9,185 @@ meta_title: "Grosir Besi dan Baja di Jayaraharja Bogor"
 focus_keyphrase: "grosir besi dan baja di jayaraharja bogor"
 featured_image: "/images/bogor/toko-distributor-besi-bogor-69.jpg"
 ---
+**Grosir Besi dan Baja di Jayaraharja Bogor** – Membangun atau merenovasi properti di Jayaraharja Bogor membutuhkan material solid dan terpercaya. Sumber Baja Mandiri hadir sebagai solusi lengkap untuk kebutuhan besi dan baja Anda. Kami menyediakan berbagai pilihan produk berkualitas tinggi, didukung harga kompetitif dan layanan terbaik untuk memastikan kelancaran proyek Anda.
 
-Dalam dunia pembangunan, menentukan produk terbaik menjadi faktor yang amat krusial untuk memastikan kekokohan dan ketahanan bangunan. Bila Anda tengah membutuhkan penyedia Besi dan Baja terlengkap di Jayaraharja, **Toko Sumber Baja Mandiri** merupakan pilihan ideal bagi pemenuhan produk bangunan Anda. Kami menyediakan beragam tipe Besi dan Baja dengan kualitas terbaik beserta biaya bersaing, siap membantu konstruksi Anda baik skala sederhana maupun besar.
-
-Menjadi supplier andal, Kami memahami bahwa masing-masing pekerjaan menghendaki material yang tepat dengan kualitas premium. Oleh karena itu, **Toko Sumber Baja Mandiri** menyediakan dengan berbagai pilihan besi beton, wiremesh, decking baja, baja tipis, panel atap, pipa kotak, profil C, dan profil H demi menyediakan kebutuhan pembangunan Anda. Dengan layanan bermutu dan barang unggul, Kami bertekad agar sebagai partner terbaik bagi tiap konstruksi pengembangan Anda.
+Sebagai penyedia terkemuka, Kami mengerti pentingnya memiliki material yang tepat untuk setiap tahapan konstruksi. Kami menawarkan beragam produk, mulai dari besi beton, wiremesh, hingga baja profil, dirancang untuk memenuhi tuntutan proyek apapun – baik skala kecil maupun besar. Dengan komitmen pada kualitas dan kepuasan pelanggan, **Sumber Baja Mandiri** siap menjadi mitra terpercaya Anda.
 
 ![Grosir Besi dan Baja di Jayaraharja Bogor](/images/bogor/toko-distributor-besi-bogor-69.jpg)
 
-## Keunggulan Toko Sumber Baja Mandiri di Jayaraharja
+## Mengapa Memilih Sumber Baja Mandiri di Jayaraharja Bogor?
 
-Sebagai penyedia bahan Besi dan Baja terkemuka di Jayaraharja, kami memberikan aneka keistimewaan yang akan memberikan nilai tambahan bagi pelaksanaan proyek Anda:
+Memilih supplier yang tepat adalah langkah penting dalam kesuksesan proyek konstruksi Anda. Sumber Baja Mandiri di Jayaraharja Bogor menawarkan sejumlah keunggulan yang membedakan kami dari yang lain:
 
-### 1\. Ketersediaan Stok Lengkap
+### 1. Stok Barang yang Berlimpah
 
-Kami senantiasa memelihara persediaan material dalam jumlah yg memadai agar pelanggan bisa tenang tanpa perlu takut akan kehabisan barang. Dengan ketersediaan stok yang senantiasa ada, pelaksanaan proyek kamu dapat berlangsung tanpa adanya kendala yang diakibatkan oleh keterlambatan pasokan.
+Kami menjaga ketersediaan stok yang memadai untuk memastikan Anda tidak mengalami kendala kekurangan material saat dibutuhkan. Dengan pasokan yang stabil, proyek Anda dapat berjalan sesuai jadwal tanpa penundaan yang tidak perlu.
 
-### 2\. Harga Kompetitif dan Transparan
+### 2. Harga Bersaing dan Transparansi
 
-Kami memberikan tarif terbaik di industri tanpa memotong kualitas. Kami memberikan tarif yg jelas dan transparan, tanpa tarif yang tidak terlihat yang tersembunyi, sehingga pelanggan dapat mengatur anggaran proyek dengan efisien. Perusahaan kami sering rutin menawarkan penawaran dan potongan spesial untuk pembelian dalam jumlah kuantitas besar.
+Kami menawarkan harga yang kompetitif tanpa mengorbankan kualitas. Kami menjamin transparansi dalam setiap transaksi, tanpa biaya tersembunyi, sehingga Anda dapat mengelola anggaran proyek dengan lebih efisien. Seringkali, kami juga menawarkan promo menarik untuk pembelian dalam jumlah banyak.
 
-### 3\. Kualitas Terjamin dan Standar SNI
+### 3. Kualitas Terjamin dengan Sertifikasi SNI
 
-Semua barang kami berasal dari produsen terpercaya dan sudah memenuhi kriteria industri, termasuk sudah memenuhi kriteria industri, termasuk **Standar Nasional Indonesia (SNI)**. Dengan kualitas yang dijamin, produk kami mempunyai ketahanan tinggi pada beban, korosi, serta kondisi lingkungan lainnya.
+Semua produk kami bersumber dari produsen terpercaya dan telah memenuhi standar industri, termasuk **Standar Nasional Indonesia (SNI)**. Jaminan kualitas ini memastikan kekuatan, ketahanan, dan keamanan setiap material yang Anda gunakan. 
 
-### 4\. Layanan Profesional dan Konsultasi Gratis
+### 4. Layanan Profesional dan Konsultasi Ahli
 
-Kami memiliki group profesional yang siap membantu kamu memilih material yang tepat bagi proyek. Kami sering menawarkan konsultasi gratis bagi membantu customer untuk memilih tipe dan detil Besi dan Baja yang tepat.
+Tim profesional kami siap membantu Anda dalam memilih material yang paling sesuai dengan kebutuhan spesifik proyek Anda. Kami menyediakan konsultasi gratis untuk memberikan saran ahli dan memastikan Anda mendapatkan solusi yang optimal.
 
-### 5\. Pengiriman Cepat dan Aman di Jayaraharja
+### 5. Pengiriman Tepat Waktu dan Aman di Jayaraharja Bogor
 
-Kami melayani layanan ke berbagai lokasi di Jayaraharja serta sekitarnya dalam tanggap dan terjamin. Dengan armada logistik yg handal, pesanan Anda akan sampai tepat waktu tanpa adanya kendala. Perusahaan kami memastikan agar setiap produk dikemas secara terjamin supaya tiba dalam kondisi kondisi optimal.
+Kami menyediakan layanan pengiriman cepat dan aman ke seluruh area Jayaraharja Bogor dan sekitarnya. Armada logistik kami yang handal memastikan pesanan Anda sampai tepat waktu dan dalam kondisi prima.
 
-### 6\. Beragam Pilihan Produk dalam Satu Tempat
+### 6. Pilihan Produk Lengkap dalam Satu Tempat
 
-Kami menawarkan aneka jenis Besi dan Baja dalam satu-satunya tempat, sehingga pelanggan tak perlu repot mencari-cari di berbagai tempat. Melalui variasi ukuran serta spesifikasi yang tersedia, pelanggan bisa memenuhi semua seluruh permintaan bahan dalam satu kali transaksi.
+Kami menawarkan berbagai jenis Besi dan Baja dalam satu lokasi, menghemat waktu dan tenaga Anda. Dengan berbagai ukuran dan spesifikasi yang tersedia, Anda dapat memenuhi semua kebutuhan material Anda dalam satu transaksi.
 
-### 7\. Pelayanan Ramah dan Responsif
+### 7. Pelayanan Ramah dan Responsif
 
-Kami selalu memprioritaskan kepuasan pelanggan dengan memberikan layanan yang baik hati dan tanggap. Grup customer service kami siap menanggapi pertanyaan serta memberikan informasi mengenai produk serta pelayanan kami dengan cepat serta tepat.
+Kepuasan pelanggan adalah prioritas utama kami. Tim customer service kami yang ramah dan responsif siap menjawab pertanyaan Anda dan memberikan informasi yang akurat dan terpercaya.
 
-## Jenis Besi dan Baja yang Tersedia di Jayaraharja
 
-Kami menyediakan berbagai jenis Besi dan Baja bermutu tinggi dalam mengakomodasi kebutuhan berbagai tipe proyek skala kecil sampai besar. Berikut merupakan beberapa produk terbaik kami yang telah dipercaya oleh banyak pelanggan seluruh Indonesia untuk konstruksi skala kecil hingga besar:
 
-### 1\. Besi Beton
+## Ragam Produk Besi dan Baja Berkualitas di Jayaraharja Bogor
 
-Besi beton merupakan salah satu material utama untuk pembangunan bangunan karena berfungsi sebagai tulangan dalam beton bertulang. Material ini sangat penting karena menyediakan kekuatan tahan untuk struktur beton yg secara hanya mempunyai daya tekan. Kami memiliki 2 tipe besi beton dalam kualitas premium:
+Kami menyediakan berbagai jenis Besi dan Baja berkualitas tinggi untuk memenuhi kebutuhan beragam proyek konstruksi. Berikut adalah beberapa produk unggulan kami:
+
+### 1. Besi Beton: Tulangan Utama Konstruksi Anda
+
+Besi beton adalah material krusial dalam konstruksi beton bertulang, berfungsi sebagai penguat untuk menahan gaya tarik. Kami menyediakan dua jenis besi beton berkualitas tinggi:
 
 #### a. Besi Beton Polos (BJTP)
 
-**Karakteristik:**
+**Spesifikasi:**
 
-- Memiliki permukaan halus tanpa gerigi
-- Diameter tersedia: 6mm, 8mm, 10mm, 12mm, 16mm, serta 19mm
-- Kekuatan tarik minimum: 240 MPa
-- Panjang standar: 12 meter setiap batang
+- Permukaan halus tanpa gelombang.
+- Diameter tersedia: 6mm, 8mm, 10mm, 12mm, 16mm, dan 19mm.
+- Kekuatan tarik minimum: 240 MPa.
+- Panjang standar: 12 meter per batang.
 
-**Aplikasi Ideal:**
+**Ideal Untuk:**
 
-- Proyek konstruksi kecil seperti rumah tinggal satu lantai
-- Pembuatan tembok, teralis, dan ornamen bangunan
-- Konstruksi non-struktural seperti saluran air serta drainase
-- Proyek renovasi rumah dan bangunan sederhana
+- Proyek konstruksi sederhana seperti rumah tinggal satu lantai.
+- Pembuatan tembok, teralis, dan ornamen bangunan.
+- Struktur non-struktural seperti saluran air dan drainase.
+- Proyek renovasi rumah dan bangunan sederhana.
 
 **Keunggulan:**
 
-- Mudah dibengkokkan dan dibentuk sesuai kebutuhan
-- Harga lebih terjangkau dibandingkan besi ulir
-- Pemasangan lebih mudah serta cepat
-- Cocok untuk area dengan risiko gempa rendah
+- Mudah dibentuk dan dibengkokkan sesuai kebutuhan.
+- Harga relatif terjangkau.
+- Pemasangan lebih cepat dan mudah.
+- Cocok untuk wilayah dengan risiko gempa rendah.
 
 #### b. Besi Beton Ulir (BJTD)
 
-**Karakteristik:**
+**Spesifikasi:**
 
-- Memiliki tekstur ulir (deformed) yg meningkatkan daya cengkeram pada beton
-- Diameter tersedia: 10mm, 13mm, 16mm, 19mm, 22mm, 25mm, 29mm, serta 32mm
-- Kekuatan tarik minimum: 400 MPa sampai 500 MPa tergantung grade
-- Panjang standar: 12 meter setiap batang
+- Tekstur ulir (deformed) untuk cengkeraman lebih kuat pada beton.
+- Diameter tersedia: 10mm, 13mm, 16mm, 19mm, 22mm, 25mm, 29mm, dan 32mm.
+- Kekuatan tarik minimum: 400 MPa hingga 500 MPa (tergantung grade).
+- Panjang standar: 12 meter per batang.
 
-**Aplikasi Ideal:**
+**Ideal Untuk:**
 
-- Struktur bangunan bertingkat dan gedung pencakar langit
-- Proyek infrastruktur besar seperti jembatan, bendungan, serta pelabuhan
-- Bangunan pada area rawan gempa
-- Struktur yang mempertahankan daya dinamis tinggi
+- Struktur bangunan bertingkat dan gedung pencakar langit.
+- Proyek infrastruktur besar seperti jembatan dan pelabuhan.
+- Konstruksi di wilayah rawan gempa.
+- Struktur yang membutuhkan daya tahan tinggi terhadap beban dinamis.
 
 **Keunggulan:**
 
-- Daya lekat pada beton 40% lebih kuat jika dibandingkan besi polos
-- Meningkatkan daya tahan struktur dalam signifikan
-- Mengurangi potensi pergeseran saat terjadi guncangan atau gempa
-- Sesuai dengan kriteria SNI 2052:2017 untuk konstruksi bangunan tahan gempa
+- Daya lekat pada beton lebih kuat 40% dibandingkan besi polos.
+- Meningkatkan kekuatan dan daya tahan struktur secara signifikan.
+- Mengurangi risiko pergeseran saat terjadi guncangan atau gempa.
+- Memenuhi standar SNI 2052:2017 untuk konstruksi tahan gempa.
 
-Besi beton yang kami sediakan sudah lulus uji laboratorium serta memiliki sertifikasi SNI (Standar Nasional Indonesia), sehingga memberikan jaminan ketahanan terhadap tekanan serta beban berat, memastikan keamanan dalam setiap konstruksi yang Anda kerjakan. Kami juga menyediakan servis pemotongan serta pembengkokan berdasarkan kebutuhan desain proyek kamu.
+Besi beton yang kami sediakan telah melalui uji laboratorium dan memiliki sertifikasi SNI, menjamin ketahanan terhadap tekanan dan beban berat. Kami juga menyediakan jasa pemotongan dan pembengkokan besi beton sesuai kebutuhan desain proyek Anda.
 
-### 2\. Besi Wiremesh
+### 2. Besi Wiremesh: Penguat Beton yang Efisien
 
-Besi wiremesh adalah selembar logam yg terdiri dari jaringan kawat baja yg berfungsi untuk menguatkan konstruksi beton pada proyek pengecoran lantai, dinding, dan jalan. Bahan ini menjadi jawaban efektif untuk distribusi muatan yang rata dan mencegah pecah pada bangunan beton.
+Besi wiremesh adalah jaringan kawat baja yang digunakan untuk memperkuat konstruksi beton pada lantai, dinding, dan jalan. Material ini mendistribusikan beban secara merata, mencegah retak pada struktur beton.
 
 **Spesifikasi Produk:**
 
-- **Jenis Wire Mesh:**
-    - Wire Mesh M4 – M12 (diameter serat 4mm – 12mm)
-    - Wire Mesh konvensional dan fabrikasi
-    - Roll Mesh (gulungan) dan Lembaran Mesh
-- **Ukuran Grid:** 15x15cm, 20x20cm, 25x25cm, serta custom berdasarkan permintaan
-- **Ukuran Lembaran:** 2,1m x 5,4m (standar) serta ukuran custom
-- **Bahan:** Baja low carbon rendah, serta tinggi
+- **Jenis Wire Mesh:** M4 – M12 (diameter kawat 4mm – 12mm); konvensional, fabrikasi, roll mesh, dan lembaran mesh.
+- **Ukuran Grid:** 15x15cm, 20x20cm, 25x25cm, atau custom.
+- **Ukuran Lembaran:** 2,1m x 5,4m (standar) atau custom.
+- **Bahan:** Baja karbon rendah berkualitas tinggi.
 
 **Varian Produk:**
 
-- **Wiremesh Galvanis:** Dibalut seng untuk perlindungan dari korosi
-- **Wiremesh Biasa:** Tanpa adanya lapisan, cocok untuk tempat interior
-- **Wiremesh Custom:** Dibuat berdasarkan spesifikasi khusus proyek
+- **Wiremesh Galvanis:** Dilapisi seng untuk perlindungan korosi.
+- **Wiremesh Biasa:** Cocok untuk aplikasi interior.
+- **Wiremesh Custom:** Dibuat sesuai spesifikasi proyek Anda.
 
-**Keunggulan Wiremesh kami:**
+**Keunggulan Wiremesh Kami:**
 
-- Mempercepat pengerjaan proyek konstruksi hingga 30-40% jika dibandingkan metode konvensional
-- Mengurangi kemungkinan pecah pada beton melalui penyebaran beban yg lebih merata
-- Memberikan kekuatan yg konsisten pada seluruh struktur
-- Mengurangi jumlah sambungan yang berpotensi menjadi titik lemah
-- Mengurangi pengeluaran tenaga kerja disebabkan kemudahan serta kecepatan pemasangan
-- Tersedia dalam berbagai ukuran serta spesifikasi yang dapat diatur dengan kebutuhan proyek Anda
+- Mempercepat pengerjaan proyek hingga 30-40%.
+- Mencegah retak pada beton dengan distribusi beban yang merata.
+- Memberikan kekuatan yang konsisten pada seluruh struktur.
+- Mengurangi jumlah sambungan yang berpotensi menjadi titik lemah.
+- Lebih efisien dan ekonomis dibandingkan metode konvensional.
+- Tersedia dalam berbagai ukuran dan spesifikasi.
 
 **Aplikasi Ideal:**
 
-- Pengecoran dasar rumah, gedung, serta area komersial
-- Pembuatan jalan beton serta perkerasan area parkir
-- Konstruksi basis pesawat serta pelabuhan
-- Pembuatan kolam renang dan struktur penampung air
-- Penguat dinding panel serta partisi
-- Pembuatan tanggul dan saluran irigasi
+- Pengecoran lantai rumah, gedung, dan area komersial.
+- Pembuatan jalan beton, parkiran, dan area pedestrian.
+- Konstruksi basis pesawat dan pelabuhan.
+- Pembuatan kolam renang dan struktur penampung air.
+- Penguat dinding panel dan partisi.
+- Pembuatan tanggul dan saluran irigasi.
 
-Kami memiliki wiremesh dalam bentuk berbagai ukuran, baik dalam bentuk lembaran maupun gulungan, yang dapat disesuaikan dengan permintaan proyek Anda. Tim konsultan teknis kami siap sedia membantu menentukan kriteria wiremesh yg tepat bagi kebutuhan konstruksi spesifik Anda.
+Kami menyediakan wiremesh dalam berbagai ukuran dan bentuk agar sesuai dengan kebutuhan proyek Anda. Konsultan teknis kami siap membantu Anda memilih jenis wiremesh yang tepat untuk konstruksi Anda.
 
-### 3\. Bondek
+### 3. Bondek: Solusi Lantai Beton yang Praktis dan Kuat
 
-Bondek merupakan material pelapis dasar modern yang berfungsi sebagai pengganti bekisting konvensional serta sekaligus menjadi penguat positif pada lantai beton. Material ini terbuat dari baja ringan berkualitas tinggi yg berlapis galvanis untuk daya tahan pada korosi.
+Bondek adalah pelapis dasar modern yang menggantikan bekisting konvensional dan meningkatkan kekuatan lantai beton. Terbuat dari baja ringan berkualitas tinggi dengan lapisan galvanis untuk ketahanan korosi.
 
 **Spesifikasi Teknis:**
 
-- **Ketebalan:** 0,65mm, 0,70mm, 0,75mm, dan 1,0mm
-- **Lebar Efektif:** 1000mm
-- **Panjang:** 1,5m sampai 12m (dapat disesuaikan dengan kebutuhan)
-- **Tinggi Gelombang:** 50mm-55mm
-- **Material:** Baja galvanis yang memiliki lapisan zinc 220-275 g/m²
-- **Kekuatan Tarik:** Minimum 550 MPa
-- **Standar Produksi:** SNI dan ASTM A653/A653M
+- **Ketebalan:** 0,65mm, 0,70mm, 0,75mm, dan 1,0mm.
+- **Lebar Efektif:** 1000mm.
+- **Panjang:** 1,5m sampai 12m (dapat disesuaikan).
+- **Tinggi Gelombang:** 50mm-55mm.
+- **Material:** Baja galvanis dengan lapisan zinc 220-275 g/m².
+- **Kekuatan Tarik:** Minimum 550 MPa.
+- **Standar Produksi:** SNI dan ASTM A653/A653M.
 
 **Varian Produk:**
 
-- **Bondek Regular:** Untuk aplikasi dasar beton standar
-- **Bondek Heavy Duty:** Dikhususkan untuk area yang memiliki beban tinggi
-- **Bondek Tahan Api:** Mempunyai rating tahan api hingga 2 jam
+- **Bondek Regular:** Untuk aplikasi dasar beton standar.
+- **Bondek Heavy Duty:** Untuk area dengan beban tinggi.
+- **Bondek Tahan Api:** Memberikan rating tahan api hingga 2 jam.
 
-**Keunggulan Bondek kami:**
+**Keunggulan Bondek Kami:**
 
-- Mempercepat proses pengecoran hingga 40% karena dapat langsung dipasang tanpa adanya butuh bekisting tambahan
-- Mengurangi banyaknya pemakaian kayu dalam proyek konstruksi hingga 90%, sehingga lebih ramah lingkungan dan ekonomis
-- Menjadikan struktur jadi kokoh dengan ketahanan yang optimal terhadap beban hidup dan beban mati
-- Menghemat biaya tenaga kerja dan waktu pemasangan sampai 30%
-- Memiliki perhitungan yg lebih presisi serta dapat diprediksi
-- Mengurangi jumlah beton yg dibutuhkan sekitar 15-20%
-- Permukaan bergelombang menyediakan daya yang kuat dengan beton
-- Dapat digunakan sebagai plafon sementara sebelum finishing finishing
-- Memungkinkan span yg lebih panjang tanpa tiang penyangga
+- Mempercepat pengecoran hingga 40%.
+- Mengurangi penggunaan kayu hingga 90%, lebih ramah lingkungan.
+- Meningkatkan kekuatan dan ketahanan struktur.
+- Menghemat biaya tenaga kerja dan waktu pemasangan.
+- Memungkinkan perhitungan yang lebih presisi.
+- Mengurangi penggunaan beton hingga 15-20%.
+- Permukaan bergelombang meningkatkan daya lekat dengan beton.
+- Dapat digunakan sebagai plafon sementara.
+- Memungkinkan bentang yang lebih panjang tanpa tiang penyangga.
 
 **Aplikasi Ideal:**
 
-- Konstruksi lantai pada gedung bertingkat
-- Lantai mezzanine dan mezanin
-- Deck jembatan dan lantai parkir
-- Bangunan industri serta gudang
-- Lantai apartemen serta hotel
-- Pusat perbelanjaan dan area komersial
+- Lantai bangunan bertingkat.
+- Lantai mezzanine dan mezanin.
+- Deck jembatan dan parkir multilevel.
+- Bangunan industri dan gudang.
+- Lantai apartemen dan hotel.
+- Pusat perbelanjaan dan area komersial.
 
-Kami memiliki layanan konsultasi teknis untuk membantu menghitung kebutuhan bondek, spasi antar tulangan, serta ketebalan beton yg optimal bagi proyek kamu. Layanan pemasangan oleh tim profesional juga tersedia untuk menjamin hasil yg sempurna.
+Kami menyediakan layanan konsultasi teknis untuk menghitung kebutuhan bondek dan ketebalan beton yang optimal. Tim profesional kami juga siap membantu pemasangan untuk hasil yang maksimal.
+
+[[[PLACEHOLDER_N]]]
+
+Siap memulai proyek konstruksi Anda di Jayaraharja Bogor? Hubungi Kami sekarang untuk mendapatkan penawaran terbaik dan konsultasi gratis! Tim Kami akan dengan senang hati membantu Anda menemukan solusi besi dan baja yang paling tepat untuk kebutuhan Anda. Jangan ragu untuk menghubungi Kami melalui tombol Telepon/WhatsApp untuk konsultasi lebih lanjut. [Grosir Besi dan Baja di Pangaur Bogor](/grosir-besi-dan-baja-di-pangaur-bogor/) — Pelajari juga solusi komprehensif yang kami tawarkan di Pangaur. [Grosir Besi dan Baja di Ciapus Bogor](/grosir-besi-dan-baja-di-ciapus-bogor/) — Cari tahu bagaimana Kami dapat mendukung proyek Anda di Ciapus. Grosir Besi dan Baja di Cicadas Bogor — Spesialis besi dan baja terpercaya di Cicadas Bogor.
 
 ### 4\. Baja Ringan
 

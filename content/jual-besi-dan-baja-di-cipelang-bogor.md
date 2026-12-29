@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi dan Baja di Cipelang Bogor"
 date: "2025-03-22"
+lastmod: "2026-12-29"
 toc: true
 draft: false
 description: "Jual Besi dan Baja di Cipelang Bogor. Bangunan yg kuat dan tahan lama tidak hanya bergantung pada rancangan arsitektur, tetapi juga pada pemakaian bahan yg..."
@@ -8,183 +9,188 @@ meta_title: "Jual Besi dan Baja di Cipelang Bogor"
 focus_keyphrase: "jual besi dan baja di cipelang bogor"
 featured_image: "/images/bogor/toko-distributor-besi-bogor-36.jpg"
 ---
+**Jual Besi dan Baja di Cipelang Bogor** – Mencari material konstruksi berkualitas tinggi di Cipelang Bogor? Sumber Baja Mandiri hadir sebagai solusi lengkap untuk kebutuhan besi beton, wiremesh, baja ringan, dan lainnya. Kami berkomitmen memberikan produk unggulan dan layanan profesional untuk mendukung kesuksesan proyek Anda.
 
-Bangunan yg kuat dan tahan lama tidak hanya bergantung pada rancangan arsitektur, tetapi juga pada pemakaian bahan yg sesuai. Besi dan baja bermutu tinggi adalah komponen utama dalam memastikan struktur bangunan tetap kuat dalam menghadapi berbagai situasi lingkungan. Oleh karena itu, **Toko Sumber Baja Mandiri** merupakan solusi ideal bagi Anda yang membutuhkan material Besi dan Baja di Cipelang.
-
-Dari besi beton hingga baja ringan, kami menyediakan berbagai jenis bahan yang telah sesuai pada kriteria industri dan terbukti mempunyai ketahanan yang baik. Selaku penyedia bahan bangunan yang dapat diandalkan, kami bertekad untuk memberikan barang unggulan serta layanan profesional agar mendukung proyek konstruksi Anda dengan mutu yang terbaik.
+Kekuatan sebuah bangunan tak hanya ditentukan oleh desainnya, namun juga mutu material yang digunakan. Besi dan baja berkualitas adalah fondasi utama sebuah konstruksi yang tahan lama. Di Cipelang Bogor, **Sumber Baja Mandiri** menjadi mitra terpercaya Anda dalam menyediakan material besi dan baja yang sesuai dengan standar industri.
 
 ![Jual Besi dan Baja di Cipelang Bogor](/images/bogor/toko-distributor-besi-bogor-36.jpg)
 
-## Keunggulan Toko Sumber Baja Mandiri di Cipelang
+## Mengapa Memilih Sumber Baja Mandiri di Cipelang Bogor?
 
-Sebagai supplier material Besi dan Baja terkemuka di Cipelang, kami memberikan aneka keistimewaan yg dapat memberi manfaat lebih bagi pelaksanaan proyek Anda:
+Sebagai pemasok terkemuka material besi dan baja di Cipelang Bogor, kami menawarkan berbagai keunggulan yang akan memaksimalkan efisiensi dan kualitas proyek Anda:
 
-### 1\. Ketersediaan Stok Lengkap
+### 1. Stok Produk yang Berlimpah
 
-Kami selalu menjaga stok bahan dalam jumlah yang cukup sehingga customer tidak usahlah cemas akan kehabisan material. Dengan persediaan yg ada setiap saat, proyek kamu dapat terus berjalan tanpa adanya kendala yang disebabkan oleh keterlambatan pengiriman.
+Kami memastikan ketersediaan stok yang memadai untuk memenuhi kebutuhan proyek Anda tanpa hambatan. Persediaan kami yang selalu siap memungkinkan Anda melanjutkan pekerjaan tanpa penundaan akibat kekurangan material di Cipelang Bogor.
 
-### 2\. Harga Kompetitif dan Transparan
+### 2. Harga Kompetitif dengan Transparansi Penuh
 
-Kami menyediakan tarif yang terbaik di industri tanpa perlu mengurangi kualitas. Tarif yg kami berikan juga jelas, tanpa biaya tersembunyi, agar customer dapat mengelola anggaran proyek secara efisien. Perusahaan kami rutin menawarkan penawaran serta potongan spesial untuk pembelian dalam yg besar.
+Kami menawarkan harga yang bersaing tanpa mengorbankan kualitas. Harga yang kami berikan terbuka dan jelas, tanpa biaya tersembunyi, memungkinkan Anda mengelola anggaran proyek secara efektif. Dapatkan informasi detail terkait penawaran dan diskon khusus untuk pembelian dalam jumlah besar.
 
-### 3\. Kualitas Terjamin dan Standar SNI
+### 3. Jaminan Kualitas dan Sertifikasi SNI
 
-Setiap produk kami diambil dari pemasok yang dapat diandalkan dan sudah memenuhi kriteria industri, termasuk sudah sesuai dengan kriteria industri, termasuk **Standar Nasional Indonesia (SNI)**. Dengan memiliki kualitas yang dijamin, material yang kami jual memiliki daya tahan yang tinggi pada beban, korosi, dan pengaruh lingkungan lainnya.
+Setiap produk yang kami jual bersumber dari produsen terpercaya dan telah memenuhi standar mutu, termasuk **Standar Nasional Indonesia (SNI)**. Kualitas terjamin ini memastikan material tahan terhadap tekanan, korosi, dan berbagai kondisi lingkungan.
 
-### 4\. Layanan Profesional dan Konsultasi Gratis
+### 4. Layanan Profesional dan Konsultasi Ahli
 
-Kami memiliki group ahli yg siap menolong kamu memilih bahan yang sesuai untuk proyek. Perusahaan kami sering menawarkan layanan gratis untuk membantu pelanggan dalam menentukan tipe serta detil Besi dan Baja yg sesuai.
+Tim ahli kami siap membantu Anda memilih material yang tepat untuk kebutuhan proyek Anda. Kami menawarkan konsultasi gratis untuk membantu Anda menentukan tipe dan spesifikasi besi dan baja yang paling sesuai dengan desain konstruksi Anda.
 
-### 5\. Pengiriman Cepat dan Aman di Cipelang
+### 5. Pengiriman Cepat dan Aman di Cipelang Bogor
 
-Kami menyediakan layanan pengiriman ke berbagai banyak wilayah di wilayah Cipelang dan sekitarnya dalam proses yang cepat serta terjamin. Dengan memiliki armada logistik yg handal, pesanan kamu bakal sampai dengan tepat waktu tanpa masalah. Kami menjamin agar setiap produk dikemas secara aman agar tiba dalam kondisi baik.
+Kami menyediakan layanan pengiriman cepat dan aman ke seluruh wilayah Cipelang Bogor dan sekitarnya. Armada logistik kami yang handal memastikan pesanan Anda tiba tepat waktu dan dalam kondisi prima.
 
-### 6\. Beragam Pilihan Produk dalam Satu Tempat
+### 6. Pilihan Produk yang Lengkap dalam Satu Lokasi
 
-Kami menyediakan aneka tipe Besi dan Baja di satu-satunya lokasi, sehingga pelanggan tak perlu repot mencari di berbagai tempat yang berbeda. Dengan adanya varian ukuran dan detil, customer dapat mendapatkan semua material yg dibutuhkan pada satu kali transaksi.
+Kami menyediakan beragam jenis besi dan baja di satu tempat, menghemat waktu dan tenaga Anda. Dengan berbagai ukuran dan spesifikasi yang tersedia, Anda dapat menemukan semua material yang dibutuhkan dalam satu transaksi.
 
-### 7\. Pelayanan Ramah dan Responsif
+### 7. Pelayanan Pelanggan yang Ramah dan Responsif
 
-Kami selalu mengutamakan kenyamanan pelanggan melalui menyediakan pelayanan yang baik hati dan tanggap. Grup layanan pelanggan kami siap sedia menolong menjawab semua inquiries serta menyediakan data mengenai barang dan pelayanan kami secara cepat serta akurat.
+Kami mengutamakan kepuasan pelanggan dengan memberikan pelayanan yang ramah dan responsif. Tim layanan pelanggan kami siap menjawab pertanyaan Anda dan memberikan informasi yang akurat tentang produk dan layanan kami.
 
-## Jenis Besi dan Baja yang Tersedia di Cipelang
 
-Kami menawarkan aneka macam Besi dan Baja berkualitas tinggi untuk memenuhi kebutuhan berbagai jenis konstruksi skala kecil sampai skala besar. Di bawah ini merupakan beberapa produk unggulan kami yang sudah dipercaya oleh banyak customer di Indonesia untuk proyek skala kecil sampai besar:
 
-### 1\. Besi Beton
+## Ragam Produk Besi dan Baja yang Kami Sediakan di Cipelang
 
-Besi beton adalah salah satu bahan utama dalam pembangunan bangunan yang berperan sebagai tulangan penguat pada beton bertulang. Material ini sangat penting karena menyediakan daya tarik pada bangunan beton yg secara hanya memiliki kekuatan tekan. Kami memiliki 2 tipe besi beton dengan mutu premium:
+Kami menyediakan berbagai jenis besi dan baja berkualitas tinggi untuk memenuhi kebutuhan konstruksi dari skala kecil hingga besar. Berikut adalah beberapa produk unggulan kami yang telah dipercaya oleh banyak pelanggan di Cipelang Bogor:
+
+### 1. Besi Beton
+
+Besi beton adalah material utama dalam pembangunan bangunan. Ia berfungsi sebagai tulangan yang menguatkan struktur beton, karena beton hanya kuat terhadap tekanan. Kami menyediakan dua tipe besi beton berkualitas tinggi:
 
 #### a. Besi Beton Polos (BJTP)
 
 **Karakteristik:**
 
-- Memiliki surface halus tanpa adanya tekstur
-- Diameter tersedia: 6mm, 8mm, 10mm, 12mm, 16mm, serta 19mm
-- Kekuatan tarik minimum: 240 MPa
-- Panjang standar: 12 meter setiap batang
+- Permukaan halus tanpa tekstur.
+- Diameter yang tersedia: 6mm, 8mm, 10mm, 12mm, 16mm, dan 19mm.
+- Kekuatan tarik minimum: 240 MPa.
+- Panjang standar: 12 meter per batang.
 
 **Aplikasi Ideal:**
 
-- Proyek konstruksi kecil seperti rumah tinggal satu lantai
-- Pembuatan tembok, teralis, serta ornamen bangunan
-- Konstruksi non-struktural seperti saluran air dan drainase
-- Proyek renovasi rumah serta bangunan sederhana
+- Proyek konstruksi kecil seperti rumah tinggal satu lantai.
+- Pembuatan tembok, teralis, dan ornamen bangunan.
+- Konstruksi non-struktural seperti saluran air dan drainase.
+- Proyek renovasi rumah dan bangunan sederhana.
 
 **Keunggulan:**
 
-- Mudah dibengkokkan dan dibentuk sesuai kebutuhan
-- Harga lebih ekonomis dibandingkan besi ulir
-- Pemasangan lebih cepat serta cepat
-- Cocok untuk wilayah dengan potensi gempa rendah
+- Mudah dibengkokkan dan dibentuk sesuai kebutuhan.
+- Harga lebih ekonomis dibandingkan besi ulir.
+- Pemasangan lebih cepat dan praktis.
+- Ideal untuk wilayah dengan potensi gempa rendah.
 
 #### b. Besi Beton Ulir (BJTD)
 
 **Karakteristik:**
 
-- Memiliki permukaan bergerigi (deformed) yang menambah daya cengkeram pada beton
-- Diameter tersedia: 10mm, 13mm, 16mm, 19mm, 22mm, 25mm, 29mm, dan 32mm
-- Kekuatan tarik minimum: 400 MPa hingga 500 MPa tergantung grade
-- Panjang standar: 12 meter setiap batang
+- Permukaan bergerigi (deformed) untuk daya cengkeram yang lebih baik pada beton.
+- Diameter yang tersedia: 10mm, 13mm, 16mm, 19mm, 22mm, 25mm, 29mm, dan 32mm.
+- Kekuatan tarik minimum: 400 MPa hingga 500 MPa, tergantung grade.
+- Panjang standar: 12 meter per batang.
 
 **Aplikasi Ideal:**
 
-- Struktur bangunan bertingkat dan gedung pencakar langit
-- Proyek infrastruktur besar-besaran seperti jembatan, bendungan, serta pelabuhan
-- Bangunan di area yang berisiko gempa
-- Struktur yg mempertahankan beban dinamis tinggi
+- Struktur bangunan bertingkat dan gedung pencakar langit.
+- Proyek infrastruktur besar-besaran seperti jembatan dan pelabuhan.
+- Bangunan di area dengan risiko gempa tinggi.
+- Struktur yang menahan beban dinamis tinggi.
 
 **Keunggulan:**
 
-- Daya lekat dengan beton 40% lebih kuat dibandingkan besi polos
-- Meningkatkan daya tahan struktur dalam signifikan
-- Mengurangi risiko pergeseran saat terjadi guncangan atau gempa
-- Sesuai dengan kriteria SNI 2052:2017 bagi konstruksi bangunan tahan gempa
+- Daya lekat dengan beton lebih kuat 40% dibandingkan besi polos.
+- Meningkatkan kekuatan dan daya tahan struktur secara signifikan.
+- Mengurangi risiko pergeseran pada saat terjadi guncangan atau gempa.
+- Sesuai dengan standar SNI 2052:2017 untuk konstruksi tahan gempa.
 
-Besi beton yg kami sediakan sudah lulus uji laboratorium serta memiliki sertifikasi SNI (Standar Nasional Indonesia), agar memberikan jaminan ketahanan pada tekanan serta beban berat, memastikan keamanan dalam setiap konstruksi yg kamu kerjakan. Kami juga menyediakan servis pemotongan serta pembengkokan sesuai permintaan desain konstruksi Anda.
+Besi beton yang kami sediakan telah melalui uji laboratorium dan memiliki sertifikasi SNI, menjamin ketahanan terhadap tekanan dan beban berat untuk keamanan konstruksi Anda di Cipelang Bogor. Kami juga melayani pemotongan dan pembengkokan besi beton sesuai desain konstruksi Anda.
 
-### 2\. Besi Wiremesh
+### 2. Besi Wiremesh
 
-Besi wiremesh merupakan selembar baja yg terdiri dari anyaman serat baja yg berperan untuk memperkuat konstruksi beton pada proyek pengecoran dasar, tembok, serta jalan. Material ini menjadi jawaban yang efektif untuk distribusi beban yg rata dan mencegah pecah pada bangunan beton.
+Besi wiremesh, atau jaring kawat baja, adalah lembaran baja yang terbuat dari anyaman serat baja. Material ini digunakan untuk memperkuat konstruksi beton pada lantai, tembok, dan jalan. Wiremesh efektif untuk mendistribusikan beban secara merata dan mencegah retak pada beton.
 
 **Spesifikasi Produk:**
 
 - **Jenis Wire Mesh:**
-    - Wire Mesh M4 – M12 (diameter kawat 4mm – 12mm)
-    - Wire Mesh standar dan fabrikasi
-    - Roll Mesh (gulungan) dan Lembaran Mesh
-- **Ukuran Grid:** 15x15cm, 20x20cm, 25x25cm, serta custom berdasarkan permintaan
-- **Ukuran Lembaran:** 2,1m x 5,4m (standar) serta ukuran custom
-- **Bahan:** Baja karbon rendah, dan tinggi
+    - Wire Mesh M4 – M12 (diameter kawat 4mm – 12mm).
+    - Wire Mesh standar dan fabrikasi.
+    - Roll Mesh (gulungan) dan Lembaran Mesh.
+- **Ukuran Grid:** 15x15cm, 20x20cm, 25x25cm, dan ukuran custom sesuai permintaan.
+- **Ukuran Lembaran:** 2,1m x 5,4m (standar) dan ukuran custom.
+- **Bahan:** Baja karbon rendah hingga tinggi.
 
 **Varian Produk:**
 
-- **Wiremesh Galvanis:** Dilapisi seng untuk perlindungan ekstra dari korosi
-- **Wiremesh Biasa:** Tanpa adanya lapisan, cocok untuk tempat interior
-- **Wiremesh Custom:** Dibuat sesuai kriteria khusus pekerjaan
+- **Wiremesh Galvanis:** Dilapisi seng untuk perlindungan terhadap korosi.
+- **Wiremesh Biasa:** Tanpa lapisan, cocok untuk aplikasi interior.
+- **Wiremesh Custom:** Dibuat sesuai spesifikasi khusus proyek.
 
-**Keunggulan Wiremesh kami:**
+**Keuntungan menggunakan Wiremesh kami:**
 
-- Mempercepat proses proyek konstruksi sampai 30-40% jika dibandingkan metode konvensional
-- Mengurangi risiko pecah pada beton melalui distribusi beban yg lebih
-- Memberikan kekuatan yang stabil pada seluruh konstruksi
-- Mengurangi jumlah sambungan yang mungkin menjadi tempat lemah
-- Mengurangi pengeluaran tenaga kerja disebabkan kemudahan serta efisiensi pemasangan
-- Tersedia dalam berbagai ukuran dan spesifikasi yg dapat disesuaikan dengan permintaan proyek Anda
+- Mempercepat proses konstruksi hingga 30-40% dibandingkan metode konvensional.
+- Mengurangi risiko retak pada beton dengan mendistribusikan beban secara merata.
+- Memberikan kekuatan yang stabil pada seluruh konstruksi.
+- Mengurangi jumlah sambungan yang berpotensi menjadi titik lemah.
+- Mengurangi biaya tenaga kerja karena kemudahan dan efisiensi pemasangan.
+- Tersedia dalam berbagai ukuran dan spesifikasi yang disesuaikan dengan kebutuhan proyek Anda.
 
 **Aplikasi Ideal:**
 
-- Pengecoran lantai rumah, gedung, serta area komersial
-- Pembuatan jalan beton dan perkerasan tempat parkir
-- Konstruksi landasan pesawat serta pelabuhan
-- Pembuatan kolam renang dan struktur penampung air
-- Penguat dinding panel serta partisi
-- Pembuatan tanggul dan saluran irigasi
+- Pengecoran lantai rumah, gedung, dan area komersial.
+- Pembuatan jalan beton dan perkerasan parkir.
+- Konstruksi landasan pesawat dan pelabuhan.
+- Pembuatan kolam renang dan struktur penampung air.
+- Penguat dinding panel dan partisi.
+- Pembuatan tanggul dan saluran irigasi.
 
-Kami menyediakan wiremesh dalam aneka ukuran, baik dalam format lembaran atau gulungan, yang dapat disesuaikan berdasarkan kebutuhan proyek Anda. Tim konsultan teknis kami siap sedia membantu menentukan spesifikasi wiremesh yg sesuai bagi permintaan konstruksi khusus Anda.
+Kami menyediakan wiremesh dalam berbagai ukuran, baik dalam bentuk lembaran maupun gulungan, yang dapat disesuaikan dengan kebutuhan proyek Anda di Cipelang Bogor. Tim konsultan teknis kami siap membantu Anda menentukan spesifikasi wiremesh yang tepat untuk kebutuhan konstruksi spesifik Anda.
 
-### 3\. Bondek
+### 3. Bondek
 
-Bondek merupakan bahan pelapis dasar modern yg berfungsi sebagai pengganti kerangka konvensional dan sekaligus berfungsi sebagai tulangan positif untuk lantai beton. Bahan ini terbuat dari baja ringan yang berkualitas tinggi yang dilapisi galvanis untuk daya tahan pada korosi.
+Bondek adalah pelapis dasar modern yang berfungsi sebagai pengganti kerangka konvensional sekaligus menjadi tulangan positif untuk lantai beton. Terbuat dari baja ringan berkualitas tinggi yang dilapisi galvanis untuk ketahanan terhadap korosi.
 
 **Spesifikasi Teknis:**
 
-- **Ketebalan:** 0,65mm, 0,70mm, 0,75mm, dan 1,0mm
-- **Lebar Efektif:** 1000mm
-- **Panjang:** 1,5m hingga 12m (dapat diatur berdasarkan kebutuhan)
-- **Tinggi Gelombang:** 50mm-55mm
-- **Material:** Logam galvanis yang memiliki lapisan zinc 220-275 g/m²
-- **Kekuatan Tarik:** Minimum 550 MPa
-- **Standar Produksi:** SNI serta ASTM A653/A653M
+- **Ketebalan:** 0,65mm, 0,70mm, 0,75mm, dan 1,0mm.
+- **Lebar Efektif:** 1000mm.
+- **Panjang:** 1,5m hingga 12m (dapat dipesan sesuai kebutuhan).
+- **Tinggi Gelombang:** 50mm-55mm.
+- **Material:** Baja galvanis dengan lapisan zinc 220-275 g/m².
+- **Kekuatan Tarik:** Minimum 550 MPa.
+- **Standar Produksi:** SNI dan ASTM A653/A653M.
 
 **Varian Produk:**
 
-- **Bondek Regular:** Untuk aplikasi lantai beton standar
-- **Bondek Heavy Duty:** Untuk area dengan beban tinggi
-- **Bondek Tahan Api:** Dengan rating tahan api sampai 2 jam
+- **Bondek Regular:** Untuk aplikasi lantai beton standar.
+- **Bondek Heavy Duty:** Untuk area dengan beban tinggi.
+- **Bondek Tahan Api:** Dengan rating tahan api hingga 2 jam.
 
 **Keunggulan Bondek kami:**
 
-- Mempercepat waktu pengecoran sampai 40% sebab dapat langsung dipasang tanpa adanya butuh bekisting tambahan
-- Mengurangi jumlah pemakaian kayu dalam proyek konstruksi sampai 90%, sehingga lebih ramah lingkungan dan ekonomis
-- Menjadikan struktur jadi kokoh dan ketahanan yang optimal terhadap beban hidup dan beban mati
-- Menghemat biaya tenaga kerja serta waktu pemasangan sampai 30%
-- Memiliki perhitungan yang lebih presisi dan dapat diprediksi
-- Mengurangi volume beton yang dibutuhkan sekitar 15-20%
-- Permukaan bergelombang memberikan daya yang kuat pada beton
-- Dapat digunakan sebagai plafon sementara sebelum finishing finishing
-- Memungkinkan span yang lebih panjang tanpa adanya tiang penyangga
+- Mempercepat waktu pengecoran hingga 40% karena dapat langsung dipasang tanpa bekisting tambahan.
+- Mengurangi penggunaan kayu dalam proyek konstruksi hingga 90%, lebih ramah lingkungan dan ekonomis.
+- Membuat struktur lebih kokoh dan tahan lama.
+- Menghemat biaya tenaga kerja dan waktu pemasangan hingga 30%.
+- Perhitungan yang lebih presisi dan mudah diprediksi.
+- Mengurangi volume beton yang dibutuhkan sekitar 15-20%.
+- Permukaan bergelombang memberikan daya cengkeram yang kuat pada beton.
+- Dapat digunakan sebagai plafon sementara sebelum finishing.
+- Memungkinkan bentang yang lebih panjang tanpa tiang penyangga.
 
 **Aplikasi Ideal:**
 
-- Konstruksi dasar pada gedung bertingkat
-- Lantai mezzanine serta mezanin
-- Deck jembatan serta lantai parkir
-- Bangunan industri dan gudang
-- Lantai apartemen serta hotel
-- Pusat perbelanjaan serta area komersial
+- Konstruksi dasar pada gedung bertingkat.
+- Lantai mezzanine dan mezanin.
+- Deck jembatan dan lantai parkir.
+- Bangunan industri dan gudang.
+- Lantai apartemen dan hotel.
+- Pusat perbelanjaan dan area komersial.
 
-Kami memiliki layanan konsultasi teknis untuk menolong menentukan kebutuhan bondek, spasi antar tulangan, serta ketebalan beton yg optimal bagi proyek Anda. Layanan pemasangan oleh tim profesional juga tersedia untuk memastikan hasil yang sempurna.
+Kami menyediakan layanan konsultasi teknis untuk membantu Anda menentukan kebutuhan bondek, spasi antar tulangan, dan ketebalan beton yang optimal untuk proyek Anda di Cipelang Bogor. Layanan pemasangan oleh tim profesional juga tersedia untuk memastikan hasil yang sempurna.
+
+[[[PLACEHOLDER_N]]]
+
+Untuk informasi lebih lanjut mengenai produk dan layanan kami di Cipelang Bogor, jangan ragu untuk menghubungi tim Sumber Baja Mandiri. Dapatkan penawaran terbaik dan solusi konstruksi yang tepat untuk proyek Anda saat ini. [Internal Link ke artikel terkait: Grosir Besi dan Baja di Cipenjo Bogor](https://sumberbajamandiri.com/grosir-besi-dan-baja-di-cipenjo-bogor/) [Internal Link ke artikel terkait: Toko Besi dan Baja di Cibeber I Bogor](https://sumberbajamandiri.com/toko-besi-dan-baja-di-cibeber-i-bogor/)
 
 ### 4\. Baja Ringan
 

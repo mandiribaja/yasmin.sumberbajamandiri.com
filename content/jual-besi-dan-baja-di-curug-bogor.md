@@ -1,6 +1,7 @@
 ---
 title: "Jual Besi dan Baja di Curug Bogor"
 date: "2025-04-01"
+lastmod: "2026-12-31"
 toc: true
 draft: false
 description: "Jual Besi dan Baja di Curug Bogor. Bangunan yang kuat dan tahan lama bukan hanya tergantung pada rancangan arsitektur, melainkan juga pada pemakaian..."
@@ -8,183 +9,188 @@ meta_title: "Jual Besi dan Baja di Curug Bogor"
 focus_keyphrase: "jual besi dan baja di curug bogor"
 featured_image: "/images/bogor/toko-distributor-besi-bogor-36.jpg"
 ---
+**Jual Besi dan Baja di Curug Bogor** – Pembangunan di Curug Bogor berkembang pesat, dan fondasi yang kokoh adalah kunci utama. Kami, Sumber Baja Mandiri, menyediakan solusi lengkap kebutuhan besi dan baja untuk proyek konstruksi Anda, mulai dari perumahan hingga infrastruktur skala besar. Dengan komitmen pada kualitas dan pelayanan terbaik, kami menjadi mitra terpercaya bagi para kontraktor, pengembang, dan individu di wilayah Curug Bogor.
 
-Bangunan yang kuat dan tahan lama bukan hanya tergantung pada rancangan arsitektur, melainkan juga pada pemakaian material yang benar. Material Besi dan Baja bermutu tinggi adalah kunci untuk memastikan bahwa bangunan masih kokoh di berbagai situasi lingkungan. Untuk itu, **Toko Sumber Baja Mandiri** menjadi alternatif terbaik untuk Anda yg membutuhkan material Besi dan Baja di wilayah Curug.
-
-Mulai dari besi beton sampai baja ringan, kami menawarkan berbagai tipe material yg sudah memenuhi standar industri dan terbukti memiliki daya tahan tinggi. Selaku pemasok bahan konstruksi yg dapat dipercaya, perusahaan kami berkomitmen dalam memberikan produk berkualitas tinggi dan pelayanan profesional untuk mendukung proyek konstruksi Anda dengan dari kualitas terbaik.
+Kami menyediakan berbagai macam material besi dan baja, termasuk besi beton, wiremesh, baja ringan, dan lainnya, yang telah memenuhi standar mutu tertinggi dan siap mendukung kesuksesan proyek Anda. Kami memahami bahwa setiap proyek memiliki kebutuhan yang unik. Karena itu, kami tidak hanya menawarkan produk berkualitas, tetapi juga solusi yang disesuaikan dengan anggaran dan spesifikasi teknis yang Anda butuhkan.
 
 ![Jual Besi dan Baja di Curug Bogor](/images/bogor/toko-distributor-besi-bogor-36.jpg)
 
-## Keunggulan Toko Sumber Baja Mandiri di Curug
+## Mengapa Memilih Sumber Baja Mandiri di Curug?
 
-Sebagai supplier material Besi dan Baja terkemuka di wilayah Curug, kami memberikan aneka keistimewaan yang akan memberikan nilai lebih bagi proyek kamu:
+Sebagai penyedia material konstruksi yang terkemuka di Curug, kami menawarkan lebih dari sekadar produk. Kami membangun hubungan jangka panjang dengan pelanggan kami berdasarkan kepercayaan dan kinerja yang unggul. Berikut adalah alasan utama mengapa Anda harus memilih Sumber Baja Mandiri:
 
-### 1\. Ketersediaan Stok Lengkap
+### 1. Ketersediaan Stok yang Luas
 
-Kami memastikan persediaan bahan bahan dengan jumlah besar sehingga pelanggan tak perlu khawatir kehabisan barang. Dengan persediaan yg selalu ada, proyek Anda dapat berlangsung tanpa kendala karena keterlambatan pasokan material.
+Kami menjaga persediaan yang melimpah untuk memastikan proyek Anda tidak terhambat akibat kekurangan material. Persediaan kami yang stabil menjamin kelancaran proses konstruksi Anda, tanpa perlu menunggu suplai yang lama.
 
-### 2\. Harga Kompetitif dan Transparan
+### 2. Harga Bersaing dan Transparan
 
-Kami menyediakan tarif yang terbaik di pasaran tanpa mengurangi kualitas. Harga yang perusahaan kami berikan juga jelas, tanpa biaya yang tidak terlihat, agar pelanggan bisa lebih mudah mengelola anggaran pelaksanaan proyek. Perusahaan kami rutin memberikan penawaran dan potongan spesial untuk pembelian dalam jumlah yang banyak.
+Kami berkomitmen memberikan harga yang kompetitif tanpa mengorbankan kualitas produk. Sistem harga kami yang transparan memungkinkan Anda untuk mengelola anggaran proyek dengan lebih efektif, tanpa biaya tersembunyi yang tidak terduga. Dapatkan informasi harga terbaru dengan mudah melalui [[[PLACEHOLDER_N]]].
 
-### 3\. Kualitas Terjamin dan Standar SNI
+### 3. Jaminan Kualitas dan Sertifikasi SNI
 
-Setiap produk yang kami tawarkan berasal dari pemasok yang dapat diandalkan dan telah sesuai dengan kriteria industri, termasuk telah memenuhi dengan kriteria industri, termasuk **Standar Nasional Indonesia (SNI)**. Bahan yang kami jual mempunyai mutu terjamin serta ketahanan tinggi terhadap beban, karat, dan faktor lingkungan lainnya.
+Semua produk kami bersumber dari produsen terpercaya dan telah memenuhi **Standar Nasional Indonesia (SNI)**. Kualitas terjamin ini memberikan Anda ketenangan pikiran, mengetahui bahwa Anda menggunakan material yang kuat, tahan lama, dan aman untuk konstruksi Anda.
 
-### 4\. Layanan Profesional dan Konsultasi Gratis
+### 4. Dukungan Teknis dan Konsultasi Gratis
 
-Tim kami terdiri dari staf profesional yang siap membantu Anda dalam memilih material yg sesuai dengan permintaan proyek. Perusahaan kami juga memberikan konsultasi gratis bagi membantu pelanggan dalam menentukan tipe dan spesifikasi Besi dan Baja yg sesuai.
+Tim ahli kami siap memberikan konsultasi gratis untuk membantu Anda memilih material yang paling sesuai dengan kebutuhan proyek Anda. Kami akan memberikan panduan teknis secara profesional, sehingga Anda dapat membuat keputusan yang tepat dan efisien.
 
-### 5\. Pengiriman Cepat dan Aman di Curug
+### 5. Pengiriman Tepat Waktu dan Aman di Curug Bogor
 
-Kami menghadirkan layanan ke berbagai daerah di wilayah Curug serta sekitarnya dengan sistem yang cepat dan aman. Dengan armada logistik yang handal, order Anda bakal tiba tepat waktu tanpa adanya masalah. Kami sering memastikan pengemasan yang aman agar produk tiba dalam yg baik.
+Kami menawarkan layanan pengiriman cepat dan aman ke seluruh wilayah Curug Bogor dan sekitarnya. Dengan armada logistik yang handal, kami memastikan material Anda tiba di lokasi proyek tepat waktu dan dalam kondisi prima.
 
-### 6\. Beragam Pilihan Produk dalam Satu Tempat
+### 6. Ragam Produk dalam Satu Lokasi
 
-Kami menyediakan aneka tipe Besi dan Baja di satu tempat, sehingga customer tidak usahlah bingung mencari di banyak lokasi. Dengan variasi ukuran serta spesifikasi yang tersedia, pelanggan bisa memenuhi semua seluruh permintaan material dalam satu kali pembelian.
+Anda dapat menemukan berbagai jenis besi dan baja yang Anda butuhkan di satu tempat. Ini menghemat waktu dan biaya Anda, karena Anda tidak perlu mencari ke beberapa pemasok yang berbeda.
 
-### 7\. Pelayanan Ramah dan Responsif
+### 7. Layanan Pelanggan yang Responsif
 
-Kami senantiasa memprioritaskan kepuasan pelanggan melalui pelayanan yang baik hati serta tanggap. Tim customer service kami siap menjawab pertanyaan dan menyediakan informasi tentang barang dan pelayanan kami secara segera dan akurat.
+Kami mengutamakan kepuasan pelanggan dan berkomitmen memberikan layanan yang ramah, cepat, dan akurat. Tim customer service kami siap menjawab pertanyaan Anda dan membantu Anda dalam setiap langkah proses pembelian.
 
-## Jenis Besi dan Baja yang Tersedia di Curug
 
-Kami menyediakan aneka jenis Besi dan Baja bermutu tinggi untuk memenuhi kebutuhan aneka jenis proyek skala kecil hingga besar. Di bawah ini merupakan sejumlah produk unggulan kami yg telah dikenal oleh banyak customer di Indonesia dalam proyek skala kecil hingga besar:
 
-### 1\. Besi Beton
+## Jenis-Jenis Besi dan Baja yang Kami Sediakan di Curug
 
-Besi beton adalah material utama bahan penting untuk pembangunan bangunan karena berperan sebagai tulangan penguat dalam beton bertulang. Material ini sangat penting karena menyediakan kekuatan tarik untuk struktur beton yang secara hanya mempunyai kekuatan tekan. Kami memiliki 2 tipe besi beton dengan mutu premium:
+Kami menyediakan berbagai macam besi dan baja berkualitas tinggi yang terpercaya untuk memenuhi beragam kebutuhan konstruksi. Berikut adalah beberapa produk unggulan kami yang banyak digunakan oleh para profesional konstruksi di seluruh Indonesia:
+
+### 1. Besi Beton
+
+Besi beton adalah material vital dalam konstruksi beton bertulang, berfungsi sebagai penopang utama yang memberikan kekuatan tarik dan meningkatkan daya tahan struktur. Kami menyediakan dua jenis besi beton dengan kualitas terjamin:
 
 #### a. Besi Beton Polos (BJTP)
 
-**Karakteristik:**
+**Spesifikasi:**
 
-- Memiliki surface halus tanpa adanya gerigi
-- Diameter tersedia: 6mm, 8mm, 10mm, 12mm, 16mm, dan 19mm
-- Kekuatan tarik minimum: 240 MPa
-- Panjang standar: 12 meter per batang
+- Permukaan halus tanpa profil bergerigi.
+- Tersedia dalam diameter: 6mm, 8mm, 10mm, 12mm, 16mm, dan 19mm.
+- Kekuatan tarik minimum: 240 MPa.
+- Panjang standar: 12 meter per batang.
 
-**Aplikasi Ideal:**
+**Aplikasi yang Direkomendasikan:**
 
-- Proyek konstruksi kecil seperti rumah tinggal satu lantai
-- Pembuatan pagar, teralis, serta ornamen bangunan
-- Konstruksi non-struktural seperti saluran air dan drainase
-- Proyek renovasi bangunan serta bangunan sederhana
+- Konstruksi rumah tinggal sederhana.
+- Pembuatan pagar, teralis, dan elemen dekoratif.
+- Pengerjaan drainase dan saluran irigasi.
+- Proyek renovasi ringan dan bangunan skala kecil.
 
 **Keunggulan:**
 
-- Mudah dibengkokkan serta dibentuk sesuai permintaan
-- Harga lebih ekonomis dibandingkan besi ulir
-- Pemasangan lebih mudah serta praktis
-- Cocok untuk area dengan potensi gempa rendah
+- Mudah dibentuk dan ditekuk sesuai desain.
+- Harga lebih ekonomis dibandingkan besi ulir.
+- Proses pemasangan yang lebih praktis dan efisien.
+- Ideal untuk area dengan risiko gempa rendah.
 
 #### b. Besi Beton Ulir (BJTD)
 
-**Karakteristik:**
+**Spesifikasi:**
 
-- Memiliki permukaan bergerigi (deformed) yg meningkatkan daya cengkeram pada beton
-- Diameter tersedia: 10mm, 13mm, 16mm, 19mm, 22mm, 25mm, 29mm, serta 32mm
-- Kekuatan tarik minimum: 400 MPa hingga 500 MPa tergantung grade
-- Panjang standar: 12 meter setiap batang
+- Permukaan bergerigi untuk daya cengkeram yang lebih kuat pada beton.
+- Tersedia dalam diameter: 10mm, 13mm, 16mm, 19mm, 22mm, 25mm, 29mm, dan 32mm.
+- Kekuatan tarik minimum: 400 MPa hingga 500 MPa (tergantung grade).
+- Panjang standar: 12 meter per batang.
 
-**Aplikasi Ideal:**
+**Aplikasi yang Direkomendasikan:**
 
-- Struktur bangunan bertingkat serta gedung pencakar langit
-- Proyek infrastruktur besar-besaran contohnya jembatan, bendungan, dan pelabuhan
-- Bangunan pada area yang berisiko gempa
-- Struktur yang mempertahankan beban dinamis tinggi
+- Konstruksi bangunan bertingkat dan infrastruktur besar.
+- Proyek jembatan, bendungan, dan pelabuhan.
+- Bangunan di daerah rawan gempa.
+- Struktur yang menahan beban dinamis tinggi.
 
 **Keunggulan:**
 
-- Daya lekat pada beton 40% lebih kuat dibandingkan besi polos
-- Meningkatkan kekuatan struktur dalam signifikan
-- Mengurangi potensi pergeseran saat terjadi getaran atau gempa
-- Sesuai dengan standar SNI 2052:2017 bagi konstruksi bangunan tahan gempa
+- Daya lekat pada beton meningkat hingga 40% dibandingkan besi polos.
+- Secara signifikan meningkatkan kekuatan dan stabilitas struktur.
+- Mengurangi potensi pergeseran atau deformasi akibat getaran.
+- Memenuhi standar SNI 2052:2017 untuk bangunan tahan gempa.
 
-Besi beton yg kami sediakan telah lulus uji laboratorium serta memiliki sertifikasi SNI (Standar Nasional Indonesia), agar memberikan jaminan ketahanan terhadap beban serta beban berat, agar keamanan dalam setiap konstruksi yang kamu kerjakan. Kami juga memiliki servis pemotongan dan pembengkokan berdasarkan permintaan desain proyek Anda.
+Kami menjamin bahwa semua besi beton yang kami jual telah melalui uji laboratorium yang ketat dan memiliki sertifikasi SNI untuk memastikan kualitas dan keamanannya. Layanan pemotongan dan pembengkokan besi beton sesuai desain Anda juga tersedia.
 
-### 2\. Besi Wiremesh
+### 2. Besi Wiremesh
 
-Besi wiremesh merupakan selembar logam yg dibentuk dari anyaman serat baja yg berperan untuk memperkuat konstruksi beton dalam proyek pengecoran dasar, tembok, dan jalan. Material ini menjadi jawaban yang efektif untuk distribusi beban yang rata dan menghindari retakan pada konstruksi beton.
+Besi wiremesh adalah jaringan kawat baja yang dianyam menjadi satu lembaran, digunakan untuk memperkuat konstruksi beton, khususnya pada lantai, dinding, dan fondasi. Material ini membantu mendistribusikan beban secara merata dan mencegah retakan pada beton.
 
 **Spesifikasi Produk:**
 
 - **Jenis Wire Mesh:**
-    - Wire Mesh M4 – M12 (diameter kawat 4mm – 12mm)
-    - Wire Mesh konvensional dan fabrikasi
-    - Roll Mesh (gulungan) serta Lembaran Mesh
-- **Ukuran Grid:** 15x15cm, 20x20cm, 25x25cm, serta custom sesuai permintaan
-- **Ukuran Lembaran:** 2,1m x 5,4m (standar) serta ukuran custom
-- **Bahan:** Baja karbon medium, serta tinggi
+    - Wire Mesh M4 – M12 (diameter kawat 4mm – 12mm).
+    - Wire Mesh konvensional dan fabrikasi.
+    - Roll Mesh (gulungan) dan Lembaran Mesh.
+- **Ukuran Grid:** 15x15cm, 20x20cm, 25x25cm, dan ukuran custom.
+- **Ukuran Lembaran:** 2,1m x 5,4m (standar) dan ukuran custom.
+- **Bahan:** Baja karbon medium dan tinggi.
 
-**Varian Produk:**
+**Pilihan Varian:**
 
-- **Wiremesh Galvanis:** Dilapisi seng untuk perlindungan ekstra terhadap korosi
-- **Wiremesh Biasa:** Tanpa adanya lapisan, cocok untuk area interior
-- **Wiremesh Custom:** Dibuat berdasarkan kriteria khusus proyek
+- **Wiremesh Galvanis:** Dilapisi seng untuk perlindungan korosi ekstra.
+- **Wiremesh Biasa:** Tanpa lapisan, cocok untuk aplikasi interior.
+- **Wiremesh Custom:** Diproduksi sesuai spesifikasi proyek Anda.
 
-**Keunggulan Wiremesh kami:**
+**Keunggulan Wiremesh Kami:**
 
-- Mempercepat pengerjaan proyek konstruksi sampai 30-40% jika dibandingkan metode standar
-- Mengurangi kemungkinan pecah pada beton melalui penyebaran beban yg lebih merata
-- Memberikan kekuatan yg konsisten pada seluruh konstruksi
-- Mengurangi banyaknya sambungan yang berpotensi menjadi tempat lemah
-- Mengurangi biaya tenaga kerja karena kemudahan dan kecepatan pemasangan
-- Tersedia dalam berbagai ukuran serta spesifikasi yg dapat disesuaikan dengan kebutuhan proyek Anda
+- Mempercepat pengerjaan proyek konstruksi hingga 30-40%.
+- Mengurangi risiko retak pada beton dengan distribusi beban merata.
+- Memberikan kekuatan yang konsisten dan seragam pada seluruh struktur.
+- Mengurangi jumlah sambungan yang berpotensi lemah.
+- Meningkatkan efisiensi biaya tenaga kerja dan waktu pemasangan.
+- Tersedia dalam berbagai ukuran dan spesifikasi yang dapat disesuaikan.
 
-**Aplikasi Ideal:**
+**Aplikasi yang Ideal:**
 
-- Pengecoran dasar rumah, gedung, dan area komersial
-- Pembuatan jalan beton dan perkerasan area parkir
-- Konstruksi landasan pesawat serta pelabuhan
-- Pembuatan kolam renang serta struktur penampung air
-- Penguat dinding panel serta partisi
-- Pembuatan tanggul dan saluran irigasi
+- Pengecoran lantai rumah, gedung, dan area komersial.
+- Pembuatan jalan beton dan perkerasan parkir.
+- Konstruksi landasan pesawat dan pelabuhan.
+- Pembuatan kolam renang dan struktur penampung air.
+- Penguat dinding panel dan partisi.
+- Pembuatan tanggul dan saluran irigasi.
 
-Kami memiliki wiremesh dalam bentuk berbagai ukuran, baik dalam bentuk lembaran atau gulungan, yg dapat disesuaikan berdasarkan kebutuhan proyek Anda. Grup konsultan teknis kami siap membantu memilih spesifikasi wiremesh yang tepat untuk kebutuhan konstruksi khusus kamu.
+Kami menyediakan wiremesh dalam bentuk lembaran atau gulungan yang dapat disesuaikan dengan kebutuhan proyek Anda. Konsultan teknis kami siap membantu memilih spesifikasi wiremesh yang tepat untuk konstruksi khusus Anda.
 
-### 3\. Bondek
+### 3. Bondek
 
-Bondek merupakan bahan pelapis dasar modern yg berperan sebagai alternatif bekisting konvensional serta sekaligus berfungsi sebagai tulangan positif pada lantai beton. Bahan ini terbuat dari logam ringan berkualitas tinggi yang berlapis galvanis untuk ketahanan pada korosi.
+Bondek adalah lapisan atap modern yang berfungsi sebagai pengganti bekisting konvensional dan sekaligus bertindak sebagai tulangan positif pada lantai beton. Terbuat dari logam ringan berkualitas tinggi dengan lapisan galvanis untuk perlindungan korosi.
 
 **Spesifikasi Teknis:**
 
-- **Ketebalan:** 0,65mm, 0,70mm, 0,75mm, serta 1,0mm
-- **Lebar Efektif:** 1000mm
-- **Panjang:** 1,5m sampai 12m (bisa disesuaikan berdasarkan permintaan)
-- **Tinggi Gelombang:** 50mm-55mm
-- **Material:** Baja galvanis yang memiliki lapisan zinc 220-275 g/m²
-- **Kekuatan Tarik:** Minimum 550 MPa
-- **Standar Produksi:** SNI serta ASTM A653/A653M
+- **Ketebalan:** 0,65mm, 0,70mm, 0,75mm, dan 1,0mm.
+- **Lebar Efektif:** 1000mm.
+- **Panjang:** 1,5m hingga 12m (sesuai permintaan).
+- **Tinggi Gelombang:** 50mm-55mm.
+- **Material:** Baja galvanis dengan lapisan zinc 220-275 g/m².
+- **Kekuatan Tarik:** Minimum 550 MPa.
+- **Standar Produksi:** SNI dan ASTM A653/A653M.
 
-**Varian Produk:**
+**Pilihan Varian:**
 
-- **Bondek Regular:** Untuk aplikasi dasar beton standar
-- **Bondek Heavy Duty:** Untuk area dengan beban tinggi
-- **Bondek Tahan Api:** Dengan rating tahan api sampai 2 jam
+- **Bondek Regular:** Untuk aplikasi beton standar.
+- **Bondek Heavy Duty:** Untuk area dengan beban berat.
+- **Bondek Tahan Api:** Dengan rating tahan api hingga 2 jam.
 
-**Keunggulan Bondek kami:**
+**Keunggulan Bondek Kami:**
 
-- Mempercepat proses pengecoran sampai 40% sebab dapat langsung dipasang tanpa memerlukan bekisting tambahan
-- Mengurangi banyaknya pemakaian kayu dalam proyek konstruksi hingga 90%, sehingga lebih ramah lingkungan dan ekonomis
-- Menjadikan struktur jadi kokoh dengan ketahanan yg optimal pada beban hidup dan beban mati
-- Menghemat biaya tenaga kerja serta waktu pemasangan hingga 30%
-- Memiliki perhitungan yg lebih presisi dan dapat diprediksi
-- Mengurangi jumlah beton yang dibutuhkan kurang lebih 15-20%
-- Permukaan bergelombang memberikan ikatan yang kuat pada beton
-- Dapat berfungsi sebagai plafon sementara sebelum finishing
-- Memungkinkan span yang lebih panjang tanpa tiang penyangga
+- Mempercepat proses pengecoran hingga 40%.
+- Mengurangi penggunaan kayu hingga 90%, lebih ramah lingkungan.
+- Meningkatkan kekuatan dan ketahanan struktur.
+- Menghemat biaya tenaga kerja dan waktu pemasangan hingga 30%.
+- Perhitungan yang lebih presisi dan dapat diprediksi.
+- Mengurangi kebutuhan beton hingga 15-20%.
+- Permukaan bergelombang memberikan ikatan kuat dengan beton.
+- Dapat berfungsi sebagai plafon sementara.
+- Memungkinkan bentang yang lebih panjang tanpa tiang penyangga.
 
-**Aplikasi Ideal:**
+**Aplikasi yang Ideal:**
 
-- Konstruksi lantai pada gedung tinggi
-- Lantai mezzanine serta mezanin
-- Deck jembatan serta lantai parkir
-- Bangunan industri serta gudang
-- Lantai apartemen dan hotel
-- Pusat perbelanjaan serta area komersial
+- Lantai bangunan tinggi.
+- Lantai mezzanine.
+- Deck jembatan dan lantai parkir.
+- Bangunan industri dan gudang.
+- Lantai apartemen dan hotel.
+- Pusat perbelanjaan dan area komersial.
 
-Kami memiliki layanan konsultasi teknis untuk menolong menghitung kebutuhan bondek, spasi antar tulangan, serta ketebalan beton yang optimal untuk proyek Anda. Layanan pemasangan oleh tim profesional juga tersedia untuk menjamin hasil yg sempurna.
+Kami menawarkan layanan konsultasi teknis untuk membantu Anda menghitung kebutuhan bondek, spasi tulangan, dan ketebalan beton yang optimal. Kami juga menyediakan layanan pemasangan oleh tim profesional untuk hasil yang sempurna. [Grosir Besi dan Baja di Buanajaya Bogor](/grosir-besi-dan-baja-di-buanajaya-bogor/) – pastikan membangun dengan bahan berkualitas dari Sumber Baja Mandiri.
+
+[[[PLACEHOLDER_N]]]
+
+Jangan ragu untuk menghubungi kami untuk mendapatkan informasi lebih lanjut mengenai produk dan layanan kami. Tim kami siap membantu Anda dengan solusi besi dan baja terbaik untuk proyek konstruksi Anda di Curug Bogor. Dapatkan penawaran harga terbaik hari ini juga! [Distributor Besi dan Baja di Citaringgul Bogor](/distributor-besi-dan-baja-di-citaringgul-bogor/) – pilihan cerdas untuk kebutuhan konstruksi Anda. Hubungi kami sekarang melalui tombol Telepon/WhatsApp untuk informasi lebih lanjut dan pemesanan.
 
 ### 4\. Baja Ringan
 
